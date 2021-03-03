@@ -32,3 +32,5 @@ Dans cette zone on retrouve :
 * Le **_SOA Externe_** qui est le responsable de toutes les informations concernant la zone.
 * Les sites web tels que **_b2b.woodytoys.be_** ET **_www.woodytoys.be_**, ils sont accessibles depuis le réseaux externes.
 * Le service **_Mail_** ET **_VoIP_** .
+
+## Schémas
