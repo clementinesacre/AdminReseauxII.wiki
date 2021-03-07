@@ -254,10 +254,13 @@ En cas de dysfonctionnement, n'hésitez pas à consulter le fichier `var/log/bin
 Plusieurs erreurs peuvent provoquer que notre service DNS ne marche pas / plus, voici une liste non-exhaustive.
 
 <details>
+
 1. En utilisant un firewall, celui-ci bloque automatiquement le port 53. 
-  > Une bonne configuration du firewall est requise.
+    > Une bonne configuration du firewall est requise.
 2. Mauvaise configuration des fichiers de zones
-  > Lisez attentivement la section 'Troubleshooting'
+    > Lisez attentivement la section 'Troubleshooting'
 
 </details>
+
+
 # Analyse de sécurité
