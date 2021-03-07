@@ -13,21 +13,19 @@ Les fichiers de configuration pour ce service se trouvent ici (lien vers répert
 
 Ils sont organisés de la manière suivante : 
 * Les fichiers de configurations du **_SOA-INTERNE_** se retrouvent dans le répertoire **_SOA-INTERNE_**.
-<details>
-<pre>
-1. Le fichier named.conf.options contient la configuration générale du **_SOA-INTERNE_**.
-2. Le fichier named.conf.default-zones contient les zones correspondantes au **_SOA-INTERNE_**.
-2. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone INTERNE et la zone REVERSE associée).
-</pre>
-</details>
-
+   1. Le fichier named.conf.options contient la configuration générale du **_SOA-INTERNE_**.
+   2. Le fichier named.conf.default-zones contient les zones correspondantes au **_SOA-INTERNE_**.
+   3. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone INTERNE et la zone REVERSE associée).
 * Les fichiers de configurations du **_RESOLVER_** se retrouvent dans le répertoire **_RESOLVER_**.
-<details>
-<pre>
-1. Le fichier named.conf qui contient la configuration générale du **_RESOLVER_**
-</pre>
-</details>
+   1. Le fichier named.conf qui contient la configuration générale du **_RESOLVER_**
 
+#### Fichiers pour SOA-INTERNE
+Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` qui a été modifié comme suit : 
+<details>
+```shell
+
+``` 
+</details>
 ### Troubleshooting
 
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
