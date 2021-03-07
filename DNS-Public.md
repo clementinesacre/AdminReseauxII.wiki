@@ -17,7 +17,7 @@ Ils sont organisés de la manière suivante :
 <pre>
 1. Le fichier named.conf.options contient la configuration générale du **_SOA-INTERNE_**.
 2. Le fichier named.conf.default-zones contient les zones correspondantes au **_SOA-INTERNE_**.
-2. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone REVERSE et zone INTERNE).
+2. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone INTERNE et la zone REVERSE associée).
 </pre>
 </details>
 
