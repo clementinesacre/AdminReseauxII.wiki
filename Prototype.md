@@ -34,3 +34,5 @@ Dans cette zone on retrouve :
 * Le service **_Mail_** ET **_VoIP_** .
 
 ## Schémas
+
+![](https://github.com/clementinesacre/AdminReseauxII/img/schema_reseau.png)
