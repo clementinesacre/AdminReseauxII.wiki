@@ -23,9 +23,71 @@ Ils sont organisés de la manière suivante :
 Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` qui a été modifié comme suit : 
 <details>
 ```shell
+options {
+	directory "/var/cache/bind";
 
+	// If there is a firewall between you and nameservers you want
+	// to talk to, you may need to fix the firewall to allow multiple
+	// ports to talk.  See http://www.kb.cert.org/vuls/id/800113
+
+	// If your ISP provided one or more IP addresses for stable 
+	// nameservers, you probably want to use them as forwarders.  
+	// Uncomment the following block, and insert the addresses replacing 
+	// the all-0's placeholder.
+
+	// forwarders {
+	// 	0.0.0.0;
+	// };
+
+	//========================================================================
+	// If BIND logs error messages about the root key being expired,
+	// you will need to update your keys.  See https://www.isc.org/bind-keys
+	//========================================================================
+	dnssec-validation auto;
+	
+
+	      listen-on-v6 { any; };
+        listen-on { any; };
+
+      
+        recursion no;
+
+        allow-query  {
+                172.16.0.0/24;
+                192.168.1.0/24;
+                192.168.2.0/24;
+                192.168.3.0/24;
+                192.168.4.0/24;
+                192.168.5.0/24;
+                127.0.0.1;
+        };
+
+        allow-transfer {
+                none;
+        };
+
+};
 ``` 
 </details>
+
+Puis, il contient un autre fichier `named.conf.local` qui permet de déclarer les nouvelles zones pour lesquelles le serveur fait autorité.
+
+<details>
+``` shell
+// ZONE INTERNE
+zone "l2-1.ephec-ti.be"{
+        type master;
+        file "/etc/bind/master/l2-1.ephec-ti.be";
+};
+
+// ZONE REVERSE DE LA ZONE INTERNE
+zone "0.16.172-in-addr.arpa" {
+        type master;
+        file "/etc/bind/master/0.16.172-in-addr.arpa";
+};
+``` 
+</details>
+
 ### Troubleshooting
 
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
