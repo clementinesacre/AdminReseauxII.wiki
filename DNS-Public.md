@@ -289,6 +289,20 @@ Le **déni de service** consiste à inonder le serveur de requêtes afin de le r
  
 ## Contre-mesures possibles pour sécuriser le service 
 
+La sécurisation d’un serveur DNS, passe essentiellement par le paramétrage des restrictions des requêtes client, concernant le transfert de zone. Il est plus pratique de n'autoriser alors les clients du réseau et sous-réseaux de WoodyToys. 
+
 La première solution est de mettre à jour régulièrement les serveurs DNS car cela permettra d'éviter la prédictibilité des numéros d'identification de requêtes.
 
 ## Justification et contre-mesures mises en place
+
+Nous avons donc mis en place l'autorisation des requêtes venant d'une liste  dans le fichier **named.conf.options** : 
+`allow-query {
+		127.0.0.1;
+		172.16.0.0/24;
+		192.168.1.0/24;
+		192.168.2.0/24;
+		192.168.3.0/24;
+		192.168.4.0/24;
+		192.168.5.0/24;
+};
+`
