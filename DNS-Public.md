@@ -8,5 +8,41 @@
 
 
 # Guide de maintenance
+### Organisation des fichiers
+Les fichiers de configuration pour ce service se trouvent ici (lien vers répertoire).
+
+Ils sont organisés de la manière suivante : 
+* Les fichiers de configurations du **_SOA-INTERNE_** se retrouvent dans le répertoire **_SOA-INTERNE_**.
+<details>
+<pre>
+1. Le fichier named.conf.options contient la configuration générale du **_SOA-INTERNE_**.
+2. Le fichier named.conf.default-zones contient les zones correspondantes au **_SOA-INTERNE_**.
+2. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone REVERSE et zone INTERNE).
+</pre>
+</details>
+
+* Les fichiers de configurations du **_RESOLVER_** se retrouvent dans le répertoire **_RESOLVER_**.
+<details>
+<pre>
+1. Le fichier named.conf qui contient la configuration générale du **_RESOLVER_**
+</pre>
+</details>
+
+### Troubleshooting
+
+**VERIFICATIONS DES ZONES**
+
+#### 1. Afin de vérifier que les fichiers de zones sont bien rédigés et sans faute, veuillez utiliser la commande
+```shell
+bind# named-checkzone nomDuFichierDeZone nomDuFichierDeZone
+``` 
+Dans le cas où il n'y pas de faute sur le fichier vous obtenez un OK :
+```shell
+bind# sudo named-checkzone l2-1.ephec-ti.be l2-1.ephec-ti.be 
+zone l2-1.ephec-ti.be/IN: loaded serial 2001062501
+OK
+``` 
+
+
 
 # Analyse de sécurité
