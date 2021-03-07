@@ -245,5 +245,8 @@ bind# named-checkconf nomDuFichierDeConfiguration
 ``` 
 Dans le cas où il n'y pas de faute sur le fichier, vous n'obtenez rien. Dans le cas contraire, vous obtiendrez une ligne indiquant où se situe la faute.
 
+**CONSULTATION DES LOGS**
+
+En cas de dysfonctionnement, n'hésitez pas à consulter le fichier `var/log/bind`.
 
 # Analyse de sécurité
