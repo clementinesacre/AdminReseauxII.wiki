@@ -20,7 +20,9 @@ Ils sont organisés de la manière suivante :
    1. Le fichier named.conf qui contient la configuration générale du **_RESOLVER_**
 
 #### Fichiers pour SOA-INTERNE
-Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` qui a été modifié comme suit : 
+Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` et il contient un certain nombre de directives permettant de définir des options de configuration globales pour le serveur. 
+Il a été modifié comme suit : 
+
 <details>
 <pre>
 options {
