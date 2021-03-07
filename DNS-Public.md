@@ -297,12 +297,20 @@ La première solution est de mettre à jour régulièrement les serveurs DNS car
 
 Nous avons donc mis en place l'autorisation des requêtes venant d'une liste  dans le fichier **named.conf.options** : 
 `allow-query {
+ 
 		127.0.0.1;
+ 
 		172.16.0.0/24;
+ 
 		192.168.1.0/24;
+ 
 		192.168.2.0/24;
+ 
 		192.168.3.0/24;
-		192.168.4.0/24;
+ 
+		192.168.4.0/24; 
+ 
 		192.168.5.0/24;
+ 
 };
 `
