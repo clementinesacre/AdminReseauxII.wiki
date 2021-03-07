@@ -66,14 +66,14 @@ options {
                 none;
         };
 
-};
-``` 
+};``` 
 </details>
 
 Puis, il contient un autre fichier `named.conf.local` qui permet de déclarer les nouvelles zones pour lesquelles le serveur fait autorité.
 
 <details>
-``` shell
+
+```shell
 // ZONE INTERNE
 zone "l2-1.ephec-ti.be"{
         type master;
