@@ -289,28 +289,36 @@ Le **déni de service** consiste à inonder le serveur de requêtes afin de le r
  
 ## Contre-mesures possibles pour sécuriser le service 
 
-La sécurisation d’un serveur DNS, passe essentiellement par le paramétrage des restrictions des requêtes client, concernant le transfert de zone. Il est plus pratique de n'autoriser alors les clients du réseau et sous-réseaux de WoodyToys. 
+La sécurisation d’un serveur DNS, passe essentiellement par le paramétrage des restrictions/autorisations des requêtes client, concernant le transfert de zone. Ceci nous évitera d'avoir des requêtes de n'importe quel client venant de n'importe quel réseau. 
 
-La première solution est de mettre à jour régulièrement les serveurs DNS car cela permettra d'éviter la prédictibilité des numéros d'identification de requêtes.
+Afin d'empêcher un pirate d'obtenir des informations sur notre version de Bind et en connaître les failles, il est nécessaire de masquer celle-ci.
+
+Lorsque l'on possède un serveur DNS unique, il est également important de n'autoriser aucun transfert de zone de façon à ce qu'aucun autre serveur inconnu puisse lire nos fichiers de zones.
 
 ## Justification et contre-mesures mises en place
 
-Nous avons donc mis en place l'autorisation des requêtes venant d'une liste  dans le fichier **named.conf.options** : 
-`allow-query {
- 
+Nous avons donc mis en place l'autorisation des requêtes venant d'une liste de réseaux/sous-réseaux afin de n'accepter que les requêtes propres à l'entreprise. Nous devons donc modifier le fichier **named.conf.options** avec la commande : 
+``` 
+allow-query {
 		127.0.0.1;
- 
 		172.16.0.0/24;
- 
 		192.168.1.0/24;
- 
 		192.168.2.0/24;
- 
 		192.168.3.0/24;
- 
-		192.168.4.0/24; 
- 
+		192.168.4.0/24;
 		192.168.5.0/24;
- 
 };
-`
+``` 
+Nous avons également choisi de cacher la version de Bind afin d'empêcher les éventuels pirates à trouver les failles. Pour connaître la version de Bind, il faut utiliser la commande ```named -v```. Il suffira de modifier également le fichier **named.conf.options** avec la commande : 
+```
+version "Inconnu";
+```
+ 
+ 
+_Lorsque l'on possède un serveur DNS unique, il est également important de n'autoriser aucun transfert de zone de façon à ce qu'aucun autre serveur inconnu puisse lire nos fichiers de zones. On modifie également le fichier **named.conf.options** :_
+``` 
+allow-transfer { none; };
+```
+
+
+
