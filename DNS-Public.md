@@ -227,6 +227,12 @@ zone "0.16.172.in-addr.arpa" {
 
 ### Troubleshooting
 
+**COMMANDES**
+
+1. Utilisation de la commande `dig`
+   > Permet de faire des requêtes DNS à un résolveur DNS
+
+
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
 
 #### 1. Afin de vérifier que les fichiers de zones sont bien rédigés et sans faute, veuillez utiliser la commande
