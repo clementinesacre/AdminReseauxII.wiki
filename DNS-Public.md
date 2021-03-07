@@ -12,15 +12,15 @@
 Les fichiers de configuration pour ce service se trouvent dans le répertoire [SOA-INTERNE](https://github.com/clementinesacre/AdminReseauxII/tree/main/SOA-INTERNE) et [RESOLVER](https://github.com/clementinesacre/AdminReseauxII/tree/main/RESOLVER) .
 
 Ils sont organisés de la manière suivante : 
-* Les fichiers de configurations du **_SOA-INTERNE_** se retrouvent dans le répertoire **_SOA-INTERNE_**.
+* Les fichiers de configuration du **_SOA-INTERNE_** se retrouvent dans le répertoire **_SOA-INTERNE_**.
    1. Le fichier named.conf.options contient la configuration générale du **_SOA-INTERNE_**.
    2. Le fichier named.conf.default-zones contient les zones correspondantes au **_SOA-INTERNE_**.
    3. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone INTERNE et la zone REVERSE associée).
-* Les fichiers de configurations du **_RESOLVER_** se retrouvent dans le répertoire **_RESOLVER_**.
+* Les fichiers de configuration du **_RESOLVER_** se retrouvent dans le répertoire **_RESOLVER_**.
    1. Le fichier named.conf qui contient la configuration générale du **_RESOLVER_**
 
 #### Fichiers pour SOA-INTERNE
-Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` et il contient un certain nombre de directives permettant de définir des options de configuration globales pour le serveur. 
+Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` et il contient un certain nombre de directives permettant de définir des options de configuration globale pour le serveur. 
 Il a été modifié comme suit : 
 
 <details>
@@ -102,7 +102,7 @@ resolv  IN      A               172.16.0.1
 
 </details>
 
-Puis, nous avons crée la zone inverse appelé `0.16.172.in-addr.arpa`.
+Puis, nous avons créé la zone inverse appelé `0.16.172.in-addr.arpa`.
 
 <details>
 
