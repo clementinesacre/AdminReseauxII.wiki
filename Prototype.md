@@ -22,7 +22,7 @@ Comme vous pouvez le voir, il y a plusieurs 'parties' qui seront expliquée par 
 ### Zones
 - Zone [INTERNE](#interne)
 - Zone [DMZ](#dmz)
-
+- Zone [ENTREPRISE](#entreprise)
 #### Interne
 
 Cette zone est la zone sécurisé, dans lequel on retrouve tous les services internes à l'entreprise ainsi que les données qualifiées comme "sensibles".
