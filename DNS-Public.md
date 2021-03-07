@@ -229,9 +229,10 @@ zone "0.16.172.in-addr.arpa" {
 
 **COMMANDES**
 
-1. Utilisation de la commande `dig`
-   > Permet de faire des requêtes DNS à un résolveur DNS
-
+1. Utilisation de la commande `dig`.
+   > Permet de faire des requêtes DNS à un résolveur DNS.
+1. Utilisation de la commande `nmap`
+   > Permet de vérifier les ports ouverts.
 
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
 
