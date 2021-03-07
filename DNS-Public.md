@@ -235,6 +235,8 @@ zone "0.16.172.in-addr.arpa" {
    > Permet de vérifier les ports ouverts.
 3. Utilisation de la commande `ping`
    > Permet de vérifier la disponibilité d'un hôte.
+4. Utilisation de l'outil [MX Toolbox](http://mxtoolbox.com)
+   > Permet de vérifier le bon fonctionnement du service DNS.
 
 
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
