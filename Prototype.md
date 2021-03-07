@@ -7,8 +7,8 @@ Concernant les autres services, ils seront repartis sur les 2 autres VPS.
 <details>
 <pre>
 VPS-clémentine : TEST
-VPS-julie : Zone DMZ (accessible depuis extérieur et intérieur).
-VPS-ikram : Zone intranet (ou zone sécurisé).
+VPS-julie : Zone DMZ.
+VPS-ikram : Zone INTERNE.
 </pre>
 </details>
 
