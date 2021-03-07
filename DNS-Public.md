@@ -40,7 +40,7 @@ options {
 
       
         recursion no;
-
+        # Uniquement les requêtes autorisé le réseau interne
         allow-query  {
                 172.16.0.0/24;
                 192.168.1.0/24;
