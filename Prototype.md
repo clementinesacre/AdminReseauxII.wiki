@@ -38,12 +38,12 @@ Cette zone est la zone dites "Démilitarisée" et elle contient tous les service
 
 Dans cette zone on retrouve : 
 * Le **_SOA Externe_** qui est le responsable de toutes les informations concernant la zone.
-* Les sites web tels que **_b2b.woodytoys.be_** ET **_www.woodytoys.be_**, ils sont accessibles depuis le réseaux externes.
+* Les sites web tels que **_b2b.woodytoys.be_** ET **_www.woodytoys.be_**, ils doivent être accessibles depuis le réseau externe.
 * Le service **_Mail_** ET **_VoIP_** .
 
 #### Entreprise
 
-Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseaux.
+Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseau.
 
 Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la zone Interne ainsi que externe.
 
