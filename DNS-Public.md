@@ -30,7 +30,7 @@ Ils sont organisés de la manière suivante :
 
 ### Troubleshooting
 
-**VERIFICATIONS DES ZONES**
+**VERIFICATION DE LA SYNTAXE DES FICHIERS**
 
 #### 1. Afin de vérifier que les fichiers de zones sont bien rédigés et sans faute, veuillez utiliser la commande
 ```shell
