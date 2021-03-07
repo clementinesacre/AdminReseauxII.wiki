@@ -35,4 +35,4 @@ Dans cette zone on retrouve :
 
 ## Schémas
 
-![](https://github.com/clementinesacre/AdminReseauxII/tree/main/img/schema_reseau.png)
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_infrastructurev2.png)
