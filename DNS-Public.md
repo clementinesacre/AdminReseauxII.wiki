@@ -122,6 +122,7 @@ $TTL 86400
 ``` 
 
 </details>
+
 ### Troubleshooting
 
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
