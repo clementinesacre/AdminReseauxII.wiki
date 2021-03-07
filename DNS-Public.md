@@ -276,3 +276,9 @@ Plusieurs erreurs peuvent provoquer que notre service DNS ne marche pas / plus, 
 
 
 # Analyse de sécurité
+
+## Identification des risques
+
+On retrouve deux attaques contre les serveurs DNS : le DNS spoofing (usurpation DNS) et le DNS cache poisonning (empoisonnement du cache). 
+Le spoofing consiste à récupérer le numéro d’identification d’une requête DNS soit en écoutant le réseau ou en utilisant une faille sur le serveur permettant la prédiction de ce numéro. Avec ce numéro, l’usurpateur va répondre à la requête du client DNS en faussant la réponse. Cela causera le fait que le client utilisera l’IP du pirate.
+Le cache poisonning est le fait de faire croire à un serveur DNS qu’il reçoit une réponse valide à une requête qu’il effectue, alors qu’elle est frauduleuse. Cette attaque permet notamment la redirection d’un utilisateur vers un faux site ou une application malveillante.
