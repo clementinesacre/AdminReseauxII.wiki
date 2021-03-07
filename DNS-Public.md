@@ -42,7 +42,11 @@ bind# sudo named-checkzone l2-1.ephec-ti.be l2-1.ephec-ti.be
 zone l2-1.ephec-ti.be/IN: loaded serial 2001062501
 OK
 ``` 
-
+#### 2. Afin de vérifier que les fichiers de configuration sont bien rédigés et sans faute, veuillez utiliser la commande
+```shell
+bind# named-checkconf nomDuFichierDeConfiguration
+``` 
+Dans le cas où il n'y pas de faute sur le fichier, vous n'obtenez rien. Dans le cas contraire, vous obtiendrez un ligne indiquant où se situe la faute.
 
 
 # Analyse de sécurité
