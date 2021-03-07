@@ -45,12 +45,12 @@ Dans cette zone on retrouve :
 
 Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseaux.
 
-Chaque sous-réseaux contient une adresse IP et aura accès à la zone Interne ainsi que externe.
+Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la zone Interne ainsi que externe.
 
 **RÉPARTITION**
 
-1. Atelier avec IP : 
-2. Direction avec IP : 
-3. Commerciaux avec IP : 
-4. Comptabilité avec IP : 
-5. Sécretaria avec IP : 
+1. Atelier avec IP : `192.168.1.0`
+2. Direction avec IP : `192.168.2.0`
+3. Commerciaux avec IP : `192.168.3.0` 
+4. Comptabilité avec IP : `192.168.4.0`
+5. Secretaria avec IP : `192.168.5.0`
