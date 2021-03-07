@@ -9,7 +9,7 @@
 
 # Guide de maintenance
 ### Organisation des fichiers
-Les fichiers de configuration pour ce service se trouvent ici (lien vers répertoire).
+Les fichiers de configuration pour ce service se trouvent dans le répertoire [SOA-INTERNE](https://github.com/clementinesacre/AdminReseauxII/tree/main/SOA-INTERNE) .
 
 Ils sont organisés de la manière suivante : 
 * Les fichiers de configurations du **_SOA-INTERNE_** se retrouvent dans le répertoire **_SOA-INTERNE_**.
