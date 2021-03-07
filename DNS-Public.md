@@ -231,8 +231,11 @@ zone "0.16.172.in-addr.arpa" {
 
 1. Utilisation de la commande `dig`.
    > Permet de faire des requêtes DNS à un résolveur DNS.
-1. Utilisation de la commande `nmap`
+2. Utilisation de la commande `nmap`
    > Permet de vérifier les ports ouverts.
+3. Utilisation de la commande `ping`
+   > Permet de vérifier la disponibilité d'un hôte.
+
 
 **VERIFICATION DE LA SYNTAXE DES FICHIERS**
 
