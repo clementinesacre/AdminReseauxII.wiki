@@ -46,7 +46,7 @@ OK
 ```shell
 bind# named-checkconf nomDuFichierDeConfiguration
 ``` 
-Dans le cas où il n'y pas de faute sur le fichier, vous n'obtenez rien. Dans le cas contraire, vous obtiendrez un ligne indiquant où se situe la faute.
+Dans le cas où il n'y pas de faute sur le fichier, vous n'obtenez rien. Dans le cas contraire, vous obtiendrez une ligne indiquant où se situe la faute.
 
 
 # Analyse de sécurité
