@@ -2,6 +2,22 @@
 
 Reprendre les étapes citées plus haut et les commenter (faire une checklist)
 
-<input type="checkbox" name="fruit" value="Apple"> Apple
-<input type="checkbox" name="fruit" value="Orange"> Orange 
-<input type="checkbox" name="fruit" value="Banana"> Banana 
+<label class="container">One
+  <input type="checkbox" checked="checked">
+  <span class="checkmark"></span>
+</label>
+
+<label class="container">Two
+  <input type="checkbox">
+  <span class="checkmark"></span>
+</label>
+
+<label class="container">Three
+  <input type="checkbox">
+  <span class="checkmark"></span>
+</label>
+
+<label class="container">Four
+  <input type="checkbox">
+  <span class="checkmark"></span>
+</label>
