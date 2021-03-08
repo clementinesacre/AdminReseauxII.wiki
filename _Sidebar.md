@@ -12,11 +12,18 @@
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-service-Web">Sécurisation service Web</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Web">Sources Web</a>
 
+# Service Mail
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Mail">Analyse service Mail</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Configuration-du-service-Mail">Configuration service Mail</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Documentation-du-service-Mail">Documentation service Mail</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-service-Mail">Sécurisation service Mail</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail">Sources Mail</a>
+
 
 # Autre (à faire)
 
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Réseau-interne">Réseau interne</a>
-* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Mail">Mail</a>
+
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/VoIP">VoIP</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/FireWall">FireWall</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Prototype">Prototype</a>
