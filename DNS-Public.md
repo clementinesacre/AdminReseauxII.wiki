@@ -84,7 +84,7 @@ Les fichiers de configuration pour ce service se trouvent dans le répertoire [S
 Ils sont organisés de la manière suivante : 
 * Les fichiers de configuration du **_SOA-INTERNE_** se retrouvent dans le répertoire **_SOA-INTERNE_**.
    1. Le fichier named.conf.options contient la configuration générale du **_SOA-INTERNE_**.
-   2. Le fichier named.conf.default-zones contient les zones correspondantes au **_SOA-INTERNE_**.
+   2. Le fichier named.conf.local contient les zones correspondantes au **_SOA-INTERNE_**.
    3. Un répertoire **_MASTER_** qui contient les fichiers des zones (zone INTERNE et la zone REVERSE associée).
 * Les fichiers de configuration du **_RESOLVER_** se retrouvent dans le répertoire **_RESOLVER_**.
    1. Le fichier named.conf qui contient la configuration générale du **_RESOLVER_**
@@ -99,7 +99,6 @@ Dans `named.conf.options` modifier les lignes suivantes :
 	listen-on-v6 { any; };
         listen-on { any; };
 
-      
         recursion no;
         # Uniquement les requêtes autorisé le réseau interne
         allow-query  {
@@ -112,7 +111,6 @@ Dans `named.conf.options` modifier les lignes suivantes :
                 127.0.0.1;
         };
 
-};
 </pre>
 </details>
 
