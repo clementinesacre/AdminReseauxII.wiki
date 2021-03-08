@@ -17,18 +17,26 @@
 
 ## Solutions possibles
 
-Bind9
+<details>
+<summary>Bind9</summary>
 Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre (7)). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via Gitlab [https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md] (1). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. (8)) pour implémenter le protocole DNS (2).
+</details>
 
-OpenDNS
+<details>
+<summary>OpenDNS</summary>
 OpenDNS est un service cisco et DNS public (4). C’est un fournisseur de DNS donc c’est lui qui se charge de dire vers quelle adresse IP est dirigé chaque nom de domaine, et ce gratuitement (3). 
+</details>
 
-DNSWatch
+<details>
+<summary>DNSWatch</summary>
 DNSWatch est un fournisseur DNS sensible à la sécurité. Il est entièrement gratuit pour tous les utilisateurs, et n’offre pas de packages groupés comme OpenDNS. Mais il ne surveille aucune requête DNS (6).
+</details>
 
-Cloudflare
+<details>
+<summary>Cloudflare</summary>
 Cloudflare est une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité Internet et des services distribués de serveurs de noms de domaine. Cloudflare propose un serveur de noms de domaine gratuit pour tous les clients qui fonctionnent sur un réseau anycast (anycast = technique d'adressage et de routage permettant de rediriger les données vers le serveur informatique le « plus proche » ou le « plus efficace » selon la politique de routage (9)) (5). 
 Cloudflare permet la confidentialité des données (4).
+</details>
 
 ## Etapes de configuration
 
