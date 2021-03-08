@@ -60,7 +60,7 @@ Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la 
 
 ![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseau.png)
 
-Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype)
+Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
 
 Comme indiqué précédemment, nos VPS sont divisé en fonction des 'besoins'. 
 * Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
