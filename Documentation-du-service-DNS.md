@@ -154,7 +154,9 @@ zone "0.16.172.in-addr.arpa" {
 
 ## Guide de maintenance
 
-à remplir au fur et à mesure
+Pour ajouter un nouveau sous-réseau : 
+  > Il faut modifier le `named.conf.options` du SOA-INTERNE et ajouter l'adresse du sous-réseau dans le allow-query. 
+  > Dans le cas du RESOLVER, il faut modifier le `named.conf` et ajouter l'adresse du sous-réseau dans le `allow-recursion`.
 
 ## Troubleshooting
 
