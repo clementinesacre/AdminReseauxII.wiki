@@ -6,14 +6,14 @@
 
 “Au niveau des employés, il est intéressant que vous proposiez un plan d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP des postes fixes et du réseau Wifi. Vous pourrez utiliser des IPs fixes pour implémenter l’adressage. Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web). Il vous est demandé de ne pas vous reposer sur les services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. Un contrôle du trafic Web généré par les employés est souhaitable. Il peut en outre être intéressant de réfléchir à la gestion des identités des employés pour l’utilisation des services internes.“
 
-### Demandes fonctionnelles dérivées du cahier des charges
+### Demandes fonctionnelles 
 
-Mise en place de 2 serveurs DNS (ce qui va rendre l’accès possible aux différents services internes et externes), un SOA autoritaire en interne et un SOA autoritaire en externe.
-Mise en place d’un serveur web.
-Mise en place d’un résolveur pour permettre aux clients d’accéder aux différents services.
-Plan d’adressage IP
-Mettre en place un contrôle de trafic web généré par les employés
-Gestion des identités des employés au niveau des services internes
+* Mise en place de 2 serveurs DNS (ce qui va rendre l’accès possible aux différents services internes et externes), un SOA autoritaire en interne et un SOA autoritaire en externe.
+* Mise en place d’un serveur web.
+* Mise en place d’un résolveur pour permettre aux clients d’accéder aux différents services.
+* Plan d’adressage IP
+* Mettre en place un contrôle de trafic web généré par les employés
+* Gestion des identités des employés au niveau des services internes
 
 ## Solutions possibles
 
@@ -32,103 +32,12 @@ Cloudflare permet la confidentialité des données (4).
 
 ## Etapes de configuration
 
-A. installer bind :
-sudo apt-get update
-	→ installer les mises à jour, mettre à jour le système 
-sudo apt-get install bind9
-	→ installer bind
-sudo apt install bind9-doc dnsutils resolvconf ufw python-ply-doc 
-	→ ?
-ps -ef | grep named 
-→ vérifier que le processus named est bien initialisé)
-netstat -ltnu | grep :53 
-→ vérifier que le service dns écoute bien sur le port 53)
-
-B. Implémenter bind :
-aller dans /etc/bind/
-modifier named.com.options en rajoutant les informations adéquates ()
-	sudo nano named.conf.options
-listen-on {any;};
-	ajouter allow-recursion {127.0.0.1;};
-	recursion no;
-	allow-query {
-		127.0.0.1;
-		172.16.0.0/24;
-		192.168.1.0/24;
-		192.168.2.0/24;
-		192.168.3.0/24;
-		192.168.4.0/24;
-		192.168.5.0/24;
-};
-allow-transfert {
-	none ;
-}
-→ noter ce genre d’informations dans documentation > fichiers de configuration ?
-cc
-
-C. 
-
-sudo mkdir master
-cd master
-sudo nano l2-1.ephec-ti.be
-	$ORIGIN l2-1.ephec-ti.be.
-	$TTL 86400
-	@               IN     SOA      soa.l2-1.ephec-ti.be.     l2-1.ephec.be. (
-									2001062501 ; serial
-									21600      ; refresh after 6 hours
-									3600       ; retry after 1 hour
-									604800     ; expire after 1 week
-									86400 )    ; minimum TTL of 1 day
-
-					IN     NS       soa.l2-1.ephec-ti.be. 
-
-	erp     IN      A               172.16.0.3 
-	soa     IN      A               172.16.0.2
-	resolv  IN      A               172.16.0.1
-	
-sudo nano 0.16.172.in-addr.arpa
-	$ORIGIN 0.16.172.in-addr.arpa.
-	$TTL 86400
-	@               IN     SOA      soa.l2-1.ephec-ti.be.     l2-1.ephec.be. (
-									2001062501 ; serial
-									21600      ; refresh after 6 hours
-									3600       ; retry after 1 hour
-									604800     ; expire after 1 week
-									86400 )    ; minimum TTL of 1 day
-
-					IN     NS       soa.l2-1.ephec-ti.be.
-
-	1               PTR             resolv.l2-1.ephec-ti.be.
-	2               PTR             soa.l2-1.ephec-ti.be.
-	3               PTR             erp.l2-1.ephec-ti.be.
-	
-
-cd ..
-sudo nano named.conf.defaulot-zones
-	// ZONE INTERNE
-	zone "l2-1.ephec-ti.be"{
-			type master;
-			file "/etc/bind/master/l2-1.ephec-ti.be";
-	};
-
-	// ZONE REVERSE DE LA ZONE INTERNE
-	zone "0.16.172-in-addr.arpa" {
-			type master;
-			file "/etc/bind/master/0.16.172-in-addr.arpa";
-	};
-
-	
-sudo named-checkzone l2-1.ephec-ti.be l2-1.ephec-ti.be 
-sudo named-checkzone 0.16.172.in-addr.arpa 0.16.172.in-addr.arpa 
-sudo named-checkconf named.conf.options
-sudo named-checkconf named.conf.default-zones
-
-
-cd etc/bind
-sudo mkdir resolver
-cd resolver
-sudo nano named.conf 
-
+A. Installer bind
+B. Implémenter bind (avec les différents fichiers de configuration et de zone) en tant que SOA
+    1. Modifier le fichier named.conf.options en précisant les instructions adéquates
+    2. Créer le fichier de zone l2-1.ephec-ti.be dans le répertoire master et y mettre les instructions adéquates
+    3. Créer le fichier reverse 0.16.172.in-addr.arpa dans le répertoire master et y mettre les instructions adéquates
+    4. Préciser les deux fichiers de zone créés dans le named.conf.default-zones
 
 
 # Guide de maintenance
@@ -159,7 +68,7 @@ options {
 	dnssec-validation auto;
 	
 
-	      listen-on-v6 { any; };
+	listen-on-v6 { any; };
         listen-on { any; };
 
       
