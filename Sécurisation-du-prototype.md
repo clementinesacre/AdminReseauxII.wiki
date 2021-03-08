@@ -1,4 +1,4 @@
-Afin de sécuriser nos 3 VPS et empêcher toute intrusion, nous y avons installer fail2ban et ufw.
+Afin de sécuriser nos 3 VPS et empêcher toute intrusion, nous y avons installer **fail2ban** et ufw.
 
 ## Fail2Ban
 
