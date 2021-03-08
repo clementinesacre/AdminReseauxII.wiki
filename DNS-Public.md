@@ -56,27 +56,12 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
 
 # Configuration
 
-## Reprendre les étapes citées plus haut et les commenter
-
-hh
+Reprendre les étapes citées plus haut et les commenter (faire une checklist)
 
 
 # Documentation
 
 ## Fichiers de configuration
-
-fd
-
-## Guide de maintenance
-
-jj
-
-## Troubleshooting
-
-jj
-
-
-# Guide de maintenance
 
 ### Organisation des fichiers
 Les fichiers de configuration pour ce service se trouvent dans le répertoire [SOA-INTERNE](https://github.com/clementinesacre/AdminReseauxII/tree/main/SOA-INTERNE) et [RESOLVER](https://github.com/clementinesacre/AdminReseauxII/tree/main/RESOLVER) .
@@ -94,9 +79,8 @@ Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` et il co
 
 Dans `named.conf.options` modifier les lignes suivantes : 
 <details>
-<pre>
-
-	listen-on-v6 { any; };
+<pre>	
+        listen-on-v6 { any; };
         listen-on { any; };
 
         recursion no;
@@ -109,8 +93,7 @@ Dans `named.conf.options` modifier les lignes suivantes :
                 192.168.4.0/24;
                 192.168.5.0/24;
                 127.0.0.1;
-        };
-
+        }; 
 </pre>
 </details>
 
@@ -230,7 +213,12 @@ zone "0.16.172.in-addr.arpa" {
 </pre>
 </details> 
 
-### Troubleshooting
+## Guide de maintenance
+
+à remplir au fur et à mesure
+
+## Troubleshooting
+
 **COMMANDES**
 
 1. Utilisation de la commande `dig`.
