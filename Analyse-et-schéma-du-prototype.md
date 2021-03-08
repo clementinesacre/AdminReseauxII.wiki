@@ -46,7 +46,7 @@ Dans cette zone on retrouve :
 
 Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseau.
 
-Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la zone Interne ainsi que externe.
+Chaque sous-réseau contient une adresse IP `192.168.0.0` et aura accès à la zone interne ainsi que externe.
 
 **RÉPARTITION**
 
@@ -62,6 +62,6 @@ Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la 
 
 Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
 
-Comme indiqué précédemment, nos VPS sont divisé en fonction des 'besoins'. 
+Comme indiqué précédemment, nos VPS sont divisé comme suit. 
 * Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
 * Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
