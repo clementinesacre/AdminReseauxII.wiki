@@ -5,10 +5,16 @@
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-service-DNS">Sécurisation service DNS</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS">Sources DNS</a>
 
+# Service Web
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web">Analyse service Web</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Configuration-du-service-Web">Configuration service Web</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Documentation-du-service-Web">Documentation service Web</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-service-Web">Sécurisation service Web</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Web">Sources Web</a>
+
 
 # Autre (à faire)
-* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/DNS-Public">DNS Public</a>
-* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Web-Public">Web Public</a>
+
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Réseau-interne">Réseau interne</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Mail">Mail</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/VoIP">VoIP</a>
