@@ -91,19 +91,10 @@ Ils sont organisés de la manière suivante :
 
 #### Fichiers pour SOA-INTERNE
 Le SOA-INTERNE contient d'abord un premier fichier `named.conf.options` et il contient un certain nombre de directives permettant de définir des options de configuration globale pour le serveur. 
-Il a été modifié comme suit : 
 
+Dans `named.conf.options` modifier les lignes suivantes : 
 <details>
 <pre>
-options {
-	directory "/var/cache/bind";
-
-	// forwarders {
-	// 	0.0.0.0;
-	// };
-
-	dnssec-validation auto;
-	
 
 	listen-on-v6 { any; };
         listen-on { any; };
@@ -119,10 +110,6 @@ options {
                 192.168.4.0/24;
                 192.168.5.0/24;
                 127.0.0.1;
-        };
-
-        allow-transfer {
-                none;
         };
 
 };
@@ -147,6 +134,12 @@ zone "0.16.172-in-addr.arpa" {
 };
 ``` 
 </details>
+
+Puis après tous cela, on lance le service bind :
+
+```shell
+bind# named -g
+```
 
 #### Fichiers de zones
 Dans un premier temps, nous avons crée le fichier de zone `l2-1.ephec-ti.be`.
@@ -197,14 +190,10 @@ $TTL 86400
 #### Fichiers pour RESOLVER
 Le RESOLVER ne contient qu'un seul fichier nommé `named.conf`. Voici sa configuration : 
 
+Dans `named.conf`, dans la section "options" modifier les lignes suivantes :
 <details>
 <pre>
 
-options {
-	directory "/var/bind";
-
-	// Specify a list of CIDR masks which should be allowed to issue recursive
-	// queries to the DNS server. Do NOT specify 0.0.0.0/0 here; see above.
 	allow-recursion {
 		127.0.0.1;
 		172.16.0.0/24;
@@ -215,66 +204,16 @@ options {
 		192.168.5.0/24;
 	};
 
-	// If you want this resolver to itself resolve via means of another recursive
-	// resolver, uncomment this block and specify the IP addresses of the desired
-	// upstream resolvers.
-	//forwarders {
-	//	123.123.123.123;
-	//	123.123.123.123;
-	//};
-
-	// By default the resolver will attempt to perform recursive resolution itself
-	// if the forwarders are unavailable. If you want this resolver to fail outright
-	// if the upstream resolvers are unavailable, uncomment this directive.
-	//forward only;
-
-	// Configure the IPs to listen on here.
 	listen-on { 127.0.0.1; };
 	listen-on port 53 {any;}; 
 	listen-on-v6 { none; };
+</pre>
+</details>
 
-	// If you have problems and are behind a firewall:
-	//query-source address * port 53;
+Dans `named.conf`, APRES la section "options" il faut ajouter les lignes suivantes :
 
-	pid-file "/var/run/named/named.pid";
-
-	// Removing this block will cause BIND to revert to its default behaviour
-	// of allowing zone transfers to any host (!). There is no need to allow zone
-	// transfers when operating as a recursive resolver.
-	allow-transfer { none; };
-	dnssec-validation no; 
-   	dnssec-enable no;
-};
-
-// Briefly, a zone which has been declared delegation-only will be effectively
-// limited to containing NS RRs for subdomains, but no actual data beyond its
-// own apex (for example, its SOA RR and apex NS RRset). This can be used to
-// filter out "wildcard" or "synthesized" data from NAT boxes or from
-// authoritative name servers whose undelegated (in-zone) data is of no
-// interest.
-// See http://www.isc.org/products/BIND/delegation-only.html for more info
-
-//zone "COM" { type delegation-only; };
-//zone "NET" { type delegation-only; };
-
-zone "." IN {
-	type hint;
-	file "named.ca";
-};
-
-zone "localhost" IN {
-	type master;
-	file "pri/localhost.zone";
-	allow-update { none; };
-	notify no;
-};
-
-zone "127.in-addr.arpa" IN {
-	type master;
-	file "pri/127.zone";
-	allow-update { none; };
-	notify no;
-};
+<details>
+<pre>
 
 // ZONE INTERNE ==> Envoie requete au SOA
 zone "l2-1.ephec-ti.be" {
