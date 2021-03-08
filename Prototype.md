@@ -17,7 +17,7 @@ Voici un premier schéma logique de notre réseau.
 
 ![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_infrastructurev2.png)
 
-Comme vous pouvez le voir, il y a plusieurs 'parties' qui seront expliquées par la suite.
+Il y a plusieurs zones.
 
 ### Zones
 - Zone [INTERNE](#interne)
