@@ -1,1 +1,67 @@
-à remplir
+## Division des VPS
+Nous avons décider de séparer les différents services dans nos VPS correspondants. Tous les services qui ne doivent pas être accessible depuis l'extérieur son regrouper dans un même VPS.
+
+Concernant les autres services, ils seront repartis sur les 2 autres VPS.
+
+### Répartition
+<details>
+<pre>
+VPS-clémentine : TEST
+VPS-julie : Zone DMZ.
+VPS-ikram : Zone INTERNE.
+</pre>
+</details>
+
+## Schémas
+### SCHÉMA LOGIQUE
+Voici un premier schéma logique de notre réseau.
+
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_infrastructurev2.png)
+
+Il y a plusieurs zones.
+
+### Zones
+- Zone [INTERNE](#interne)
+- Zone [DMZ](#dmz)
+- Zone [ENTREPRISE](#entreprise)
+#### Interne
+
+Cette zone est la zone sécurisé, dans lequel on retrouve tous les services internes à l'entreprise ainsi que les données qualifiées comme "sensibles".
+
+Dans cette zone on retrouve : 
+* Le **_SOA Interne_** qui est le responsable de toutes les informations concernant la zone.
+* Le site web **_ERP_** uniquement accessible sur le réseaux interne.
+* Le **_Resolveur_** qui est le serveur qui se charge de répondre aux requêtes récursives des clients.
+
+#### DMZ
+ 
+Cette zone est la zone dites "Démilitarisée" et elle contient tous les services qui sont accessible aussi bien depuis l'extérieur que l'intérieur.
+
+Dans cette zone on retrouve : 
+* Le **_SOA Externe_** qui est le responsable de toutes les informations concernant la zone.
+* Les sites web tels que **_b2b.woodytoys.be_** ET **_www.woodytoys.be_**, ils doivent être accessibles depuis le réseau externe.
+* Le service **_Mail_** ET **_VoIP_** .
+
+#### Entreprise
+
+Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseau.
+
+Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la zone Interne ainsi que externe.
+
+**RÉPARTITION**
+
+1. Atelier avec IP : `192.168.1.0`
+2. Direction avec IP : `192.168.2.0`
+3. Commerciaux avec IP : `192.168.3.0` 
+4. Comptabilité avec IP : `192.168.4.0`
+5. Secretaria avec IP : `192.168.5.0`
+
+### SCHÉMA PRATIQUE
+
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseau.png)
+
+Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW]()
+
+Comme indiqué précédemment, nos VPS sont divisé en fonction des 'besoins'. 
+* Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
+* Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
