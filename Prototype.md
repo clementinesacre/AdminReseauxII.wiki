@@ -62,6 +62,6 @@ Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la 
 
 Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW]()
 
-Comme indiqué précédemment, nos VPS sont divisé en fonction des 'besoin'. 
-Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
-Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible par l'exterieur et intérieur comme SOA-EXT, WEB, VOIP et MAIL.
+Comme indiqué précédemment, nos VPS sont divisé en fonction des 'besoins'. 
+* Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
+* Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible par l'exterieur et intérieur comme SOA-EXT, WEB, VOIP et MAIL.
