@@ -38,8 +38,14 @@ Cloudflare est une entreprise américaine qui propose un réseau de distribution
 Cloudflare permet la confidentialité des données (4).
 </details>
 
-## Etapes de configuration
+## Solutions choisies + détails
 
+Nous avons décidé d’implémenter Bind9 au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
+De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet (10). 
+Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows (11).
+Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base (12).
+
+## Etapes de configuration
 
 1. Installer bind
 
