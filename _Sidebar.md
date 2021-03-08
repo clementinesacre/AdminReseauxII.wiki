@@ -40,8 +40,3 @@
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-prototype">Sécurisation prototype</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-prototype">Sources prototype</a>
 
-# Autre (à faire)
-
-* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/FireWall">FireWall</a>
-
-
