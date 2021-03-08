@@ -41,14 +41,14 @@ Cloudflare permet la confidentialité des données (4).
 ## Etapes de configuration
 
 
-A. Installer bind
+1. Installer bind
 
 
-B. Implémenter bind (avec les différents fichiers de configuration et de zone) en tant que SOA
-    1. Modifier le fichier named.conf.options en précisant les instructions adéquates
-    2. Créer le fichier de zone l2-1.ephec-ti.be dans le répertoire master et y mettre les instructions adéquates
-    3. Créer le fichier reverse 0.16.172.in-addr.arpa dans le répertoire master et y mettre les instructions adéquates
-    4. Préciser les deux fichiers de zone créés dans le named.conf.default-zones
+2. Implémenter bind (avec les différents fichiers de configuration et de zone) en tant que SOA
+    a. Modifier le fichier named.conf.options en précisant les instructions adéquates
+    b. Créer le fichier de zone l2-1.ephec-ti.be dans le répertoire master et y mettre les instructions adéquates
+    c. Créer le fichier reverse 0.16.172.in-addr.arpa dans le répertoire master et y mettre les instructions adéquates
+    d. Préciser les deux fichiers de zone créés dans le named.conf.default-zones
 
 
 # Guide de maintenance
