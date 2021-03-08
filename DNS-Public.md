@@ -3,11 +3,9 @@
 ## Besoins techniques
 
 ### Cahier des charges
-
 “Au niveau des employés, il est intéressant que vous proposiez un plan d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP des postes fixes et du réseau Wifi. Vous pourrez utiliser des IPs fixes pour implémenter l’adressage. Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web). Il vous est demandé de ne pas vous reposer sur les services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. Un contrôle du trafic Web généré par les employés est souhaitable. Il peut en outre être intéressant de réfléchir à la gestion des identités des employés pour l’utilisation des services internes.“
 
 ### Demandes fonctionnelles 
-
 * Mise en place de 2 serveurs DNS (ce qui va rendre l’accès possible aux différents services internes et externes), un SOA autoritaire en interne et un SOA autoritaire en externe.
 * Mise en place d’un serveur web.
 * Mise en place d’un résolveur pour permettre aux clients d’accéder aux différents services.
@@ -40,7 +38,7 @@ Cloudflare permet la confidentialité des données (4).
 
 ## Solutions choisies + détails
 
-Nous avons décidé d’implémenter Bind9 au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
+Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
 De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet (10). 
 Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows (11).
 Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base (12).
@@ -49,7 +47,6 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
 
 1. Installer bind
 
-
 2. Implémenter bind (avec les différents fichiers de configuration et de zone) en tant que SOA
    1. Modifier le fichier named.conf.options en précisant les instructions adéquates
    2. Créer le fichier de zone l2-1.ephec-ti.be dans le répertoire master et y mettre les instructions adéquates
@@ -57,7 +54,30 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
    4. Préciser les deux fichiers de zone créés dans le named.conf.default-zones
 
 
+# Configuration
+
+## Reprendre les étapes citées plus haut et les commenter
+
+hh
+
+
+# Documentation
+
+## Fichiers de configuration
+
+fd
+
+## Guide de maintenance
+
+jj
+
+## Troubleshooting
+
+jj
+
+
 # Guide de maintenance
+
 ### Organisation des fichiers
 Les fichiers de configuration pour ce service se trouvent dans le répertoire [SOA-INTERNE](https://github.com/clementinesacre/AdminReseauxII/tree/main/SOA-INTERNE) et [RESOLVER](https://github.com/clementinesacre/AdminReseauxII/tree/main/RESOLVER) .
 
@@ -129,7 +149,6 @@ zone "0.16.172-in-addr.arpa" {
 </details>
 
 #### Fichiers de zones
-
 Dans un premier temps, nous avons crée le fichier de zone `l2-1.ephec-ti.be`.
 <details>
 
@@ -274,9 +293,7 @@ zone "0.16.172.in-addr.arpa" {
 </pre>
 </details> 
 
-
 ### Troubleshooting
-
 **COMMANDES**
 
 1. Utilisation de la commande `dig`.
@@ -301,6 +318,7 @@ bind# sudo named-checkzone l2-1.ephec-ti.be l2-1.ephec-ti.be
 zone l2-1.ephec-ti.be/IN: loaded serial 2001062501
 OK
 ``` 
+
 #### 2. Afin de vérifier que les fichiers de configuration sont bien rédigés et sans faute, veuillez utiliser la commande
 ```shell
 bind# named-checkconf nomDuFichierDeConfiguration
@@ -369,6 +387,7 @@ _Lorsque l'on possède un serveur DNS unique, il est également important de n'a
 ``` 
 allow-transfer { none; };
 ```
+
 
 # Sources 
 
