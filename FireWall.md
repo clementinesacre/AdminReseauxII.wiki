@@ -1,4 +1,4 @@
-Afin de sécuriser nos 3 VPS, nous y avons installer fail2ban et ufw.
+Afin de sécuriser nos 3 VPS et empêcher toute intrusion, nous y avons installer fail2ban et ufw.
 
 ## Fail2Ban
 
@@ -22,9 +22,10 @@ printf "\033[1;32mVérification du status\033[0m"
 printf "\n"
 sudo fail2ban-client status // Voir si le jail est actif et quels jails sont traités
 ```
-Il suffira ensuite d'utiliser la commande ``` ``` pour exécuter le script, l'installation est alors finie.
+Il suffit ensuite d'utiliser la commande ``` ``` pour exécuter le script, l'installation est alors finie.
 
 ## UFW
+
 
 
 ```
