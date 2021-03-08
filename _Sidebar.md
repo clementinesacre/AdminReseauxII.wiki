@@ -30,12 +30,18 @@
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-VoIP">Analyse service VoIP</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Configuration-du-service-VoIP">Configuration service VoIP</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Documentation-du-service-VoIP">Documentation service VoIP</a>
-* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-service-VoIP">Sécurisation service VoIP</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-service-VoIP">Sécurisation service VoIP</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-VoIP">Sources VoIP</a>
 
+# Service Prototype
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-et-schéma-du-prototype">Analyse et schéma du prototype</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Configuration-du-prototype">Configuration prototype</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Documentation-du-prototype">Documentation prototype</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/S%C3%A9curisation-du-prototype">Sécurisation prototype</a>
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-prototype">Sources prototype</a>
 
 # Autre (à faire)
 
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/FireWall">FireWall</a>
-* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Prototype">Prototype</a>
+
 
