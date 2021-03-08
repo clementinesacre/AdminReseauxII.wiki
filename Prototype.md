@@ -13,6 +13,7 @@ VPS-ikram : Zone INTERNE.
 </details>
 
 ## Schémas
+### SCHÉMA LOGIQUE
 Voici un premier schéma logique de notre réseau.
 
 ![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_infrastructurev2.png)
@@ -54,3 +55,8 @@ Chaque sous-réseaux contient une adresse IP `192.168.0.0` et aura accès à la 
 3. Commerciaux avec IP : `192.168.3.0` 
 4. Comptabilité avec IP : `192.168.4.0`
 5. Secretaria avec IP : `192.168.5.0`
+
+### SCHÉMA PRATIQUE
+
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseau.png)
+
