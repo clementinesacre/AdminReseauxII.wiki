@@ -1,5 +1,5 @@
 Afin de sécuriser nos 3 VPS et empêcher toute intrusion, nous y avons installer **fail2ban** et **ufw**. 
-Nous avons décider pour faciliter la tâche, de créer un script shell que nous exécuterons par la suite.
+Nous avons décidé pour faciliter la tâche, de créer un script shell que nous exécuterons par la suite.
 
 ## Fail2Ban
 
