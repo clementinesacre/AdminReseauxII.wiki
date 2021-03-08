@@ -2,9 +2,133 @@
 
 ## Besoins techniques
 
+### Cahier des charges
+
+“Au niveau des employés, il est intéressant que vous proposiez un plan d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP des postes fixes et du réseau Wifi. Vous pourrez utiliser des IPs fixes pour implémenter l’adressage. Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web). Il vous est demandé de ne pas vous reposer sur les services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. Un contrôle du trafic Web généré par les employés est souhaitable. Il peut en outre être intéressant de réfléchir à la gestion des identités des employés pour l’utilisation des services internes.“
+
+### Demandes fonctionnelles dérivées du cahier des charges
+
+Mise en place de 2 serveurs DNS (ce qui va rendre l’accès possible aux différents services internes et externes), un SOA autoritaire en interne et un SOA autoritaire en externe.
+Mise en place d’un serveur web.
+Mise en place d’un résolveur pour permettre aux clients d’accéder aux différents services.
+Plan d’adressage IP
+Mettre en place un contrôle de trafic web généré par les employés
+Gestion des identités des employés au niveau des services internes
+
 ## Solutions possibles
 
+Bind9
+Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre (7)). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via Gitlab [https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md] (1). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. (8)) pour implémenter le protocole DNS (2).
+
+OpenDNS
+OpenDNS est un service cisco et DNS public (4). C’est un fournisseur de DNS donc c’est lui qui se charge de dire vers quelle adresse IP est dirigé chaque nom de domaine, et ce gratuitement (3). 
+
+DNSWatch
+DNSWatch est un fournisseur DNS sensible à la sécurité. Il est entièrement gratuit pour tous les utilisateurs, et n’offre pas de packages groupés comme OpenDNS. Mais il ne surveille aucune requête DNS (6).
+
+Cloudflare
+Cloudflare est une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité Internet et des services distribués de serveurs de noms de domaine. Cloudflare propose un serveur de noms de domaine gratuit pour tous les clients qui fonctionnent sur un réseau anycast (anycast = technique d'adressage et de routage permettant de rediriger les données vers le serveur informatique le « plus proche » ou le « plus efficace » selon la politique de routage (9)) (5). 
+Cloudflare permet la confidentialité des données (4).
+
 ## Etapes de configuration
+
+A. installer bind :
+sudo apt-get update
+	→ installer les mises à jour, mettre à jour le système 
+sudo apt-get install bind9
+	→ installer bind
+sudo apt install bind9-doc dnsutils resolvconf ufw python-ply-doc 
+	→ ?
+ps -ef | grep named 
+→ vérifier que le processus named est bien initialisé)
+netstat -ltnu | grep :53 
+→ vérifier que le service dns écoute bien sur le port 53)
+
+B. Implémenter bind :
+aller dans /etc/bind/
+modifier named.com.options en rajoutant les informations adéquates ()
+	sudo nano named.conf.options
+listen-on {any;};
+	ajouter allow-recursion {127.0.0.1;};
+	recursion no;
+	allow-query {
+		127.0.0.1;
+		172.16.0.0/24;
+		192.168.1.0/24;
+		192.168.2.0/24;
+		192.168.3.0/24;
+		192.168.4.0/24;
+		192.168.5.0/24;
+};
+allow-transfert {
+	none ;
+}
+→ noter ce genre d’informations dans documentation > fichiers de configuration ?
+cc
+
+C. 
+
+sudo mkdir master
+cd master
+sudo nano l2-1.ephec-ti.be
+	$ORIGIN l2-1.ephec-ti.be.
+	$TTL 86400
+	@               IN     SOA      soa.l2-1.ephec-ti.be.     l2-1.ephec.be. (
+									2001062501 ; serial
+									21600      ; refresh after 6 hours
+									3600       ; retry after 1 hour
+									604800     ; expire after 1 week
+									86400 )    ; minimum TTL of 1 day
+
+					IN     NS       soa.l2-1.ephec-ti.be. 
+
+	erp     IN      A               172.16.0.3 
+	soa     IN      A               172.16.0.2
+	resolv  IN      A               172.16.0.1
+	
+sudo nano 0.16.172.in-addr.arpa
+	$ORIGIN 0.16.172.in-addr.arpa.
+	$TTL 86400
+	@               IN     SOA      soa.l2-1.ephec-ti.be.     l2-1.ephec.be. (
+									2001062501 ; serial
+									21600      ; refresh after 6 hours
+									3600       ; retry after 1 hour
+									604800     ; expire after 1 week
+									86400 )    ; minimum TTL of 1 day
+
+					IN     NS       soa.l2-1.ephec-ti.be.
+
+	1               PTR             resolv.l2-1.ephec-ti.be.
+	2               PTR             soa.l2-1.ephec-ti.be.
+	3               PTR             erp.l2-1.ephec-ti.be.
+	
+
+cd ..
+sudo nano named.conf.defaulot-zones
+	// ZONE INTERNE
+	zone "l2-1.ephec-ti.be"{
+			type master;
+			file "/etc/bind/master/l2-1.ephec-ti.be";
+	};
+
+	// ZONE REVERSE DE LA ZONE INTERNE
+	zone "0.16.172-in-addr.arpa" {
+			type master;
+			file "/etc/bind/master/0.16.172-in-addr.arpa";
+	};
+
+	
+sudo named-checkzone l2-1.ephec-ti.be l2-1.ephec-ti.be 
+sudo named-checkzone 0.16.172.in-addr.arpa 0.16.172.in-addr.arpa 
+sudo named-checkconf named.conf.options
+sudo named-checkconf named.conf.default-zones
+
+
+cd etc/bind
+sudo mkdir resolver
+cd resolver
+sudo nano named.conf 
+
 
 
 # Guide de maintenance
