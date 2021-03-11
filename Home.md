@@ -1,31 +1,6 @@
-# Structure d'une service : 
+Ce wiki documente notre projet pour le cours Admin II. Ce projet consiste en la création de différents services, tels que le DNS, le Web, le Mail et le VoIP.
 
-* #### Analyse du service
-	* #### Besoins techniques
-		* ##### Cahier des charges
-		* ##### Demandes fonctionnelles
-	* #### Solutions possibles
-	* #### Solution choisie + détails
-	* #### Etapes de configuration
+## Structure attendue pour chacun des sevices : 
 
 
-* #### Configuration
-	* #### Etat de fonctionnement
-		* ##### Fonctionnalités qui fonctionnent
-		* ##### Fonctionnalités qui ne fonctionnent pas
-	* #### Fichiers de configuration
-	
-* #### Documentation
-	* #### Guide de maintenance
-		* ##### Organisation des configurations 
-		* ##### Modifications du service
-		* ##### Mises à jour
-		* ##### Troubleshooting
-		* ##### Erreurs fréquentes
-		
-* #### Analyse de sécurité
-	* #### Identification des risques
-	* #### Contre-mesures possibles pour sécuriser le service
-	* #### Justification et contre-mesures mises en place
-	
-* #### Sources
+![t](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/HierarchieDossiersServices.png)
