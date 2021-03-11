@@ -43,7 +43,7 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
 
 ## Etapes de configuration
 
-- [ ] Installer bind
+- [ ] Installer Bind9
 
 - [ ] Implémenter bind (avec les différents fichiers de configuration et de zone) en tant que SOA
    - [ ] Modifier le fichier named.conf.options en précisant les instructions adéquates
