@@ -20,3 +20,4 @@
 ## Installation Bind9
 * (16) : https://www.zeppelinux.es/instalacion-y-configuracion-de-bind9-en-debian/
 * (17) : https://www.installerunserveur.com/configuration-bind9
+* (18) : https://blog.foulquier.info/tutoriels/systeme/installation-et-parametrage-d-un-resolveur-dns-avec-bind-9-sur-debian-7
