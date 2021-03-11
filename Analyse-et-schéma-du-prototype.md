@@ -58,7 +58,7 @@ Chaque sous-réseau contient une adresse IP `192.168.0.0` et aura accès à la z
 
 ### SCHÉMA PRATIQUE
 
-![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseau2.png)
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseauv2.png)
 
 Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
 
