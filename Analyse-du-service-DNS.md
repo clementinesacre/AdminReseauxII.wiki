@@ -45,8 +45,5 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
 
 - [ ] Installer Bind9
 
-- [ ] Implémenter bind (avec les différents fichiers de configuration et de zone) en tant que SOA
-   - [ ] Modifier le fichier named.conf.options en précisant les instructions adéquates
-   - [ ] Créer le fichier de zone l2-1.ephec-ti.be dans le répertoire master et y mettre les instructions adéquates
-   - [ ] Créer le fichier reverse 0.16.172.in-addr.arpa dans le répertoire master et y mettre les instructions adéquates
-   - [ ] Préciser les deux fichiers de zone créés dans le named.conf.default-zones
+- [ ] Implémenter Bind en tant que SOA externe (avec les différents fichiers de configurations et de zones) 
+   - [ ] à développer
