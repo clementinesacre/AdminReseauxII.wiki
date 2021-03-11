@@ -34,7 +34,7 @@ Cloudflare est une entreprise américaine qui propose un réseau de distribution
 Cloudflare permet la confidentialité des données (4).
 </details>
 
-## Solutions choisies + détails
+## Solution choisie + détails
 
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
 De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet (10). 
