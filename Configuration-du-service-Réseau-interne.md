@@ -1,6 +1,6 @@
 # Configuration
 
-Toutes les fonctionnalités ont été configurées (cfr [[étapes|https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-DNS#etapes-de-configuration]]). **(/!\ changer le lien, il n'est pas bon)**
+Toutes les fonctionnalités ont été configurées (cfr [[étapes|https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-R%C3%A9seau-interne#etapes-de-configuration]]). 
 
 ### Voici les fonctionnalités qui fonctionnent :
 
