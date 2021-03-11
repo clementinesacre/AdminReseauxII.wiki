@@ -3,4 +3,4 @@ Ce wiki documente notre projet pour le cours Admin II. Ce projet consiste en la 
 
 Structure attendue pour chacun des sevices : 
 
-![hierarchie_dossiers](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/HierarchieDossiersServices.png)
+![hierarchie_dossiers](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/HierarchieDossiersServices4.PNG)
