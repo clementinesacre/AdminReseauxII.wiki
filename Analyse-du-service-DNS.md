@@ -3,11 +3,12 @@
 ## Besoins techniques
 
 ### Cahier des charges
-“aller cherche le bon texte“
 
-### Demandes fonctionnelles 
+“Au niveau des employés, il est intéressant que vous proposiez un plan d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP des postes fixes et du réseau Wifi. Vous pourrez utiliser des IPs fixes pour implémenter l’adressage. Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web). Il vous est demandé de ne pas vous reposer sur les services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. Un contrôle du traffic Web généré par les employés est souhaitable. Il peut en outre être intéressant de réfléchir à la gestion des identités des employés pour l’utilisation des services internes. “
+
+### Demandes fonctionnelles
+
 * Mise en place d'un SOA externe
-* voir les autres demandes
 
 ## Solutions possibles
 
@@ -41,7 +42,10 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
 
 ## Etapes de configuration
 
+- [ ] Créer un container docker pour héberger le service
 - [ ] Installer Bind9
-
-- [ ] Implémenter Bind en tant que SOA externe (avec les différents fichiers de configurations et de zones) 
-   - [ ] à développer
+- [ ] Implémenter Bind9 en tant que SOA externe (avec les différents fichiers de configurations et de zones) 
+    - [ ] Adapter les fichiers de configuration pour accueillir les nouvelles zones et répondre aux requêtes adéquates
+    - [ ] Fichier de zone
+    - [ ] Fichier de zone reverse
+- [ ] Envoyer les informations nécessaires au professeur afin de préciser le NS au gestionnaire du Name Server du domaine parent, afin que les requêtes puissent aboutir sur notre infrastructure.
