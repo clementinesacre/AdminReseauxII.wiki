@@ -25,7 +25,37 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 ### Demandes fonctionnelles 
 * Mise en place d'un serveur VoIP
 * Un plan de numérisation
+* Une série de comptes à créer
 
 ## Solutions possibles
+
+Après quelques recherches, nous avons trouvé plusieurs solutions pour la réalisation d'un serveur VoIP.
+
+### **_ASTERSK_**
+
+<details>
+
+Asterisk est un framework de communication open-source qui constitue la base de nombreux systèmes PBX commerciaux basés sur Asterisk et fournit les éléments de base nécessaires pour créer des solutions et des applications Asterisk personnalisées. Il est fort répandu et il est le leader sur le marché des PBX VoIP open source. Asterisk peut fonctionner sous Linux, BSD, OS X et Windows, et fonctionne avec la plupart des téléphones et softphones compatibles SIP.
+
+</details>
+
+### **_Elastix_**
+
+<details>
+
+Son moteur de téléphonie est alimenté par 3CX et il permet aux utilisateurs d'avoir le contrôle de leurs appareils IP tels que les téléphones, les passerelles, les lignes réseau et de ne pas être obligés d'acheter des équipements d'un seul fabricant.
+
+</details>
+
+</details>
+
+### **_Skype Connect_**
+
+<details>
+
+Skype Connect est un système PBX SIP proposé pour les professionnels avec un système de location de canaux et est basé sur le Cloud PBX. Malheureusement il n'est pas open source.
+
+</details>
+
 ## Solution choisie + détails
 ## Etapes de configuration
