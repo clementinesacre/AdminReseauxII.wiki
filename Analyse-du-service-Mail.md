@@ -29,14 +29,12 @@ Postfix permet d'éviter bon nombre de spams sans même devoir scanner les conte
 Axigen est une serveur de messagerie complet, doté d’un support technique qui offre vitesse, sécurité et fiabilité.
 Son système de stockage intelligent et à sécurité intégrée permet d'éviter toute interruption de service ou perte de données. Il assure une migration automatique à partir de n'importe quel serveur de messagerie tiers et permet d'élaborer des solutions plus performantes et plus attrayantes. 
 Les principaux services comprennent SMTP, IMAP ou POP3, serveur de liste, WebMail localisé dans plus de 20 langues, interface mobile Web Mail, journalisation ou rapports avancés, administration centralisée WEB ou CLI. (3)
-
 Axigen est recommandé pour les petites entreprises, les projets d'intégration ou les environnements de test. (2)
 </details>
 
 <details>
 <summary>SurgeMail</summary>
 SurgeMail est un serveur de messagerie de classe entreprise complet avec une messagerie intégrée basée sur le Web, une administration des comptes et du serveur basée sur le Web. 
-
 SurgeMail dispose de nombreuses fonctionnalités pour les systèmes à haute fiabilité, telles que la gestion de spams (8), la mise en miroir intégrée du serveur (=processus par lequel une réplique exacte d'un serveur est créée en permanence au moment de l'exécution. Utilisé pour la continuité des activités, la reprise après sinistre et la sauvegarde. (9)) et la prise en charge des configurations cluster et proxy, le stockage du courrier basé sur NFS, etc. (4)
 </details>
 
@@ -111,12 +109,15 @@ Exim est un agent de transfert de courrier (MTA) utilisé sur les systèmes d'ex
 		<td>Gratuit pour 5 home</td>
 	</tr>
 </table>
+La plupart des informations reprises dans ce tableau proviennent de cette [[page|https://en.wikipedia.org/wiki/Comparison_of_mail_servers]].
 
-## Solution choisie + détails
+## Solutions choisies + détails
 
 Nous avons décidé d’implémenter **Postfix** au niveau de notre serveur mail. La principale raison est que Postfix possède énormément de documentation, ce qui rend la découverte et l’implémentation du service beaucoup plus abordables et claires.
-Postfix est également très simple à administrer, ce qui permet donc de mieux sécuriser, surtout que c’est un serveur de messagerie orienté sécurité. (13)(14)
-De plus, Postfix ne possède pas de limite d’utilisateurs au delà de laquelle il faut payer (?? pas français).
+Postfix est également très simple à administrer, ce qui permet donc de mieux sécuriser, surtout que c’est un serveur de messagerie orienté sécurité. (13)(14) De plus, Postfix ne possède pas de limite d’utilisateurs au delà de laquelle il faut payer (?? pas français).
+
+
+
 L’utilisation de Postfix implique l’utilisation d’un autre serveur pour les protocoles IMAP et POP.
 Ce service est **Dovecot**. Dovecot est un serveur IMAP et POP3 open-source pour les systèmes d'exploitation de type Unix, écrit principalement dans un souci de sécurité. C’est un serveur de messagerie open-source léger, rapide et facile à configurer. (12)
 
