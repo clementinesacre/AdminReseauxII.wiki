@@ -25,7 +25,8 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 ### Demandes fonctionnelles 
 * Mise en place d'un serveur VoIP
 * Un plan de numérisation
-* Une série de comptes à créer
+* Connexion des utilisateurs (plusieurs postes)
+* Mise en place d'un firewall
 
 ## Solutions possibles
 
@@ -61,7 +62,7 @@ Skype Connect est un système PBX SIP proposé pour les professionnels avec un s
 
 Pour le service VoIP, nous avons décidé de choisir Asterisk et ce, pour plusieurs raisons.
 
-Asterisk est fort répandu et Open-Source mais il est vrai qu'il possède une documentation assez minimaliste par rapport à d'autres services et ne comprend que la configuration de base. Malgré cela, il possède une grande communauté derrière lui et ils proposent du 'contenu' comme tutoriels et autres, ce qui permet de mieux comprendre son utilisation. Des mise à jours sont réalisées assez souvent ce qui indique qu'il est bien maintenu.
+Asterisk est fort répandu et Open-Source même s'il est vrai qu'il possède une documentation assez minimaliste si l'on compare à d'autres services qui seront utilisé dans ce projet et ne comprend que la configuration de base. Malgré cela, il possède une grande communauté derrière lui et ils proposent du 'contenu' comme tutoriels et autres, ce qui permet de mieux comprendre son utilisation. Des mise à jours sont réalisées assez souvent ce qui indique qu'il est bien maintenu.
 
 Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au niveau d'e-mails ce qui correspond à nos besoins pour le projet.
 
