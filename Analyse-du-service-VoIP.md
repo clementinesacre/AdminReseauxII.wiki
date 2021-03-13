@@ -24,7 +24,7 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 
 ### Demandes fonctionnelles 
 * Mise en place d'un serveur VoIP
-* Un plan de numérisation
+* Un plan de numérotation
 * Connexion des utilisateurs (plusieurs postes)
 * Mise en place d'un firewall
 
@@ -75,17 +75,23 @@ Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au nive
 - [ ] Exposition des ports nécessaires
 - [ ] Firewall pour proteger le service
 
-## Plan de numérisation
+## Plan de numérotation
+
+Chaque département est séparé dans des groupes différents ( chaque groupe possède un numéro différent ), cela nous permettra de gérer les différentes communication plus facilement.
+
+Nous pourrons limiter les appels en fonction des besoins décrits précédemment (voir [Cahier des charges](#cahierdescharges)). Par exemple, n'importe qui voudra contacter la direction devra passer par le secrétariat.
+
+Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement composer le numéro 1.
 
 | Département | Numéro |
 | --------- | ------|
-| Direction  | 100  |
-| Comptabilité  | 200  |
-| Comptabilité (1)  | 201  |
-| Comptabilité (2) | 202  |
-| Secrétariat  | 300  |
-| Commercial  | 400  |
-| Commercial (OUT)  | 401  |
-| Atelier  | 500  |
-| Hangar  | 501  |
-| Boite vocale  | 1  |
+| **Direction**  | 100  |
+| **Comptabilité**  | 200  |
+| **Comptabilité** (1)  | 201  |
+| **Comptabilité** (2) | 202  |
+| **Secrétariat**  | 300  |
+| **Commercial**  | 400  |
+| **Commercial en extérieur**  | 401  |
+| **Atelier**  | 500  |
+| **Hangar**  | 501  |
+| **Boite vocale**  | 1  |
