@@ -22,3 +22,7 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 
 3. Tous les employés disposent d'une boîte vocale.
 
+### Demandes fonctionnelles 
+* Mise en place d'un serveur VoIP
+* Un plan de numérisation
+
