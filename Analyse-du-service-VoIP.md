@@ -74,3 +74,18 @@ Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au nive
 - [ ] Implémentation des fichiers de configuration
 - [ ] Exposition des ports nécessaires
 - [ ] Firewall pour proteger le service
+
+## Plan de numérisation
+
+| Département | Numéro |
+| --------- | ------|
+| Direction  | 100  |
+| Comptabilité  | 200  |
+| Comptabilité (1)  | 201  |
+| Comptabilité (2) | 202  |
+| Secrétariat  | 300  |
+| Commercial  | 400  |
+| Commercial (OUT)  | 401  |
+| Atelier  | 500  |
+| Hangar  | 501  |
+| Boite vocale  | 1  |
