@@ -26,3 +26,6 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 * Mise en place d'un serveur VoIP
 * Un plan de numérisation
 
+## Solutions possibles
+## Solution choisie + détails
+## Etapes de configuration
