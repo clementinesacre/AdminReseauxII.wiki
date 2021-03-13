@@ -67,3 +67,10 @@ Asterisk est fort répandu et Open-Source même s'il est vrai qu'il possède une
 Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au niveau d'e-mails ce qui correspond à nos besoins pour le projet.
 
 ## Etapes de configuration
+
+- [ ] Création d'un fichier _docker-compose.yml_ 
+   - [ ] Installations des outils nécessaire pour notre image
+
+- [ ] Implémentation des fichiers de configuration
+- [ ] Exposition des ports nécessaires
+- [ ] Firewall pour proteger le service
