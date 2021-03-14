@@ -14,38 +14,48 @@
 
 <details>
 <summary>Bind9</summary>
-Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre (7)). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] (1). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. (8)) pour implémenter le protocole DNS (2).
+Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre ([[1|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] ([[2|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. ([[3|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])) pour implémenter le protocole DNS ([[4|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
 </details>
 
 <details>
 <summary>OpenDNS</summary>
-OpenDNS est un service cisco et DNS public (4). C’est un fournisseur de DNS donc c’est lui qui se charge de dire vers quelle adresse IP est dirigé chaque nom de domaine, et ce gratuitement (3). 
+OpenDNS est un service cisco et DNS public ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). C’est un fournisseur de DNS donc c’est lui qui se charge de dire vers quelle adresse IP est dirigé chaque nom de domaine, et ce gratuitement ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
 </details>
 
 <details>
 <summary>DNSWatch</summary>
-DNSWatch est un fournisseur DNS sensible à la sécurité. Il est entièrement gratuit pour tous les utilisateurs, et n’offre pas de packages groupés comme OpenDNS. Mais il ne surveille aucune requête DNS (6).
+DNSWatch est un fournisseur DNS sensible à la sécurité. Il est entièrement gratuit pour tous les utilisateurs, et n’offre pas de packages groupés comme OpenDNS. Mais il ne surveille aucune requête DNS ([[7|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 </details>
 
 <details>
 <summary>Cloudflare</summary>
-Cloudflare est une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité Internet et des services distribués de serveurs de noms de domaine. Cloudflare propose un serveur de noms de domaine gratuit pour tous les clients qui fonctionnent sur un réseau anycast (anycast = technique d'adressage et de routage permettant de rediriger les données vers le serveur informatique le « plus proche » ou le « plus efficace » selon la politique de routage (9)) (5). 
-Cloudflare permet la confidentialité des données (4).
+Cloudflare est une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité Internet et des services distribués de serveurs de noms de domaine. Cloudflare propose un serveur de noms de domaine gratuit pour tous les clients qui fonctionnent sur un réseau anycast (anycast = technique d'adressage et de routage permettant de rediriger les données vers le serveur informatique le « plus proche » ou le « plus efficace » selon la politique de routage ([[8|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])) ([[9|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
+Cloudflare permet la confidentialité des données ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 </details>
 
 ## Solution choisie + détails
 
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
-De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet (10). 
-Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows (11).
-Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base (12).
+De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet ([[10|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
+Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows ([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
+Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base ([[12|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 
 ## Etapes de configuration
 
-- [ ] Créer un container docker pour héberger le service
+- [ ] Créer un container docker pour héberger le service et donc implémenter les informations nécessaires (dockercompose, dockerfile, ...)
 - [ ] Installer Bind9
-- [ ] Implémenter Bind9 en tant que SOA externe (avec les différents fichiers de configurations et de zones) 
+- [ ] Implémenter Bind9 en tant que SOA externe 
     - [ ] Adapter les fichiers de configuration pour accueillir les nouvelles zones et répondre aux requêtes adéquates
-    - [ ] Fichier de zone
+    - [ ] Fichier de zone 
+        - [ ] RR NS
+        - [ ] RR des sites web publics
+        - [ ] RR MX (pour le mail)
+        - [ ] RR SRV (pour le VoIP)
     - [ ] Fichier de zone reverse
-- [ ] Envoyer les informations nécessaires au professeur afin de préciser le NS au gestionnaire du Name Server du domaine parent, afin que les requêtes puissent aboutir sur notre infrastructure.
+        - [ ] NS
+        - [ ] PTR
+- [ ] Configurer la délégation au niveau de la zone parent en envoyant les informations nécessaires au professeur
+- [ ] Le NS est joignable sur le port 53 (TCP/UDP)
+- [ ] Le NS répond aux requêtes DNS sur la zone wtX
+- [ ] Le NS ne répond pas aux requêtes DNS pour d’autres zones
+- [ ] Le DNS fonctionne aussi en IPv6
