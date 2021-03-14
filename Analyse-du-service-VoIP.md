@@ -113,4 +113,4 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 | **Hangar**  | 501  |
 | **Boite vocale**  | 1  |
 
-L'entreprise dispose d'une adresse SIP contact@l2-1.ephec-ti.be
+L'entreprise est joignable depuis l'extérieur avec l'adresse SIP contact@l2-1.ephec-ti.be
