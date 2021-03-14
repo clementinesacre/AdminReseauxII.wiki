@@ -15,8 +15,10 @@
 Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttpd : 
 | Apache  | NGINX | LightTPD |
 | :--------------- | :--------------- | :--------------- |
-| Aligné à gauche  | [color=#26B260] + [/color] Léger |  Aligné à droite |
-| Aligné à gauche  | <span style="color: #26B260"> + </span> Polyvalent |   Aligné à droite |
-| Aligné à gauche  | + Facilement configurable |    Aligné à droite |
+| + Très populaire  | + Léger | + Léger |
+| Aligné à gauche  | + Polyvalent | + Polyvalent  |
+| Aligné à gauche  | + Facilement configurable |+ Facilement configurable |
+| Aligné à gauche  | + Rapide | + Monothread (peu de consommation de mémoire) |
+| | + beaucoup de documentation | + Utilisé par Youtube et Wikipedia |
 # Solution choisie + détails
 # Etapes de configuration
