@@ -16,9 +16,12 @@ Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttp
 | Apache  | NGINX | LightTPD |
 | :--------------- | :--------------- | :--------------- |
 | + Très populaire  | + Léger | + Léger |
-| Aligné à gauche  | + Polyvalent | + Polyvalent  |
-| Aligné à gauche  | + Facilement configurable |+ Facilement configurable |
-| Aligné à gauche  | + Rapide | + Monothread (peu de consommation de mémoire) |
-| | + beaucoup de documentation | + Utilisé par Youtube et Wikipedia |
+| + Flexibilité de configuration | + Polyvalent | + Polyvalent  |
+| + Installation / activation / désactivation de modules sans modifier les fichiers de configuration  | + Facilement configurable |+ Facilement configurable |
+| + Open-source   | + Rapide | + Monothread (peu de consommation de mémoire) |
+|+ Mise à jour régulière | + Beaucoup de documentation | + Utilisé par Youtube et Wikipedia |
+| + Flexible | | |
+| - Trop d’options de configuration| | |
+|- Problèmes de performances sur les sites web avec un énorme trafic | | |
 # Solution choisie + détails
 # Etapes de configuration
