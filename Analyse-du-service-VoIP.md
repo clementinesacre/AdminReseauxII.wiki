@@ -40,15 +40,26 @@ Asterisk est un framework de communication open-source qui constitue la base de 
 
 </details>
 
-### **_Elastix_**
+### **_Trixbox_**
 
 <details>
 
-Son moteur de téléphonie est alimenté par 3CX et il permet aux utilisateurs d'avoir le contrôle de leurs appareils IP tels que les téléphones, les passerelles, les lignes réseau et de ne pas être obligés d'acheter des équipements d'un seul fabricant.
+Tribox est un PBX basé sur le PBX open source Asterisk. Comme tout PBX, il permet d'interconnecter les téléphones internes d'une entreprise et de les connecter au réseau téléphonique classique. Étant un logiciel libre, il présente plusieurs avantages, comme la création de nouvelles fonctionnalités. Un élément très important est qu'il permet non seulement de se connecter à la téléphonie traditionnelle, mais qu'il offre également des services de VoIP. 
 
 </details>
 
+### **_Issabel_**
+
+<details>
+
+Moins connu que les précédents, Issabel est un serveur de communications  qui regroupe la VoIP, le courrier électronique, la messagerie instantanée, le fax entre autres. Il dispose d'une interface Web et comprend des fonctionnalités telles qu'un logiciel de centre d'appels avec numérotation. Il est né de la migration des utilisateurs d'Elastix lorsque celle-ci a été rachetée par 3CX.
+
+La fonctionnalité d'Issabel est basée sur des projets libres tels qu'Elastix, Asterisk, FreePBX, HylaFAX, Openfire et Postfix.
+
+Issabel est Open Source.
+
 </details>
+
 
 ### **_Skype Connect_**
 
@@ -57,6 +68,7 @@ Son moteur de téléphonie est alimenté par 3CX et il permet aux utilisateurs d
 Skype Connect est un système PBX SIP proposé pour les professionnels avec un système de location de canaux et est basé sur le Cloud PBX. Malheureusement il n'est pas open source.
 
 </details>
+
 
 ## Solution choisie + détails
 
@@ -68,12 +80,17 @@ Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au nive
 
 ## Etapes de configuration
 
-- [ ] Création d'un fichier _docker-compose.yml_ 
-   - [ ] Installations des outils nécessaire pour notre image
-
-- [ ] Implémentation des fichiers de configuration
-- [ ] Exposition des ports nécessaires
-- [ ] Firewall pour proteger le service
+- [ ] Installation d'Asterisk
+- [ ] Fichiers des configurations sont réalisés
+- [ ] Implémentation d'un docker-compose
+- [ ] Communications
+   - [ ] Chaque poste possède un identifiant SIP
+   - [ ] Départements peuvent joindre les autres départements
+   - [ ] Directeur et secrétaire peuvent joindre tout le monde
+   - [ ] Appel vers directeur sont rédirigés vers secrétaire 
+   - [ ] Appel extérieur aboutit sur secrétaire
+   - [ ] Tous les employés disposent d'une boite vocale
+   - [ ] Directeur, secrétaire, commerciaux et comptables peuvent joindre l'extérieur
 
 ## Plan de numérotation
 
@@ -95,3 +112,5 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 | **Atelier**  | 500  |
 | **Hangar**  | 501  |
 | **Boite vocale**  | 1  |
+
+L'entreprise dispose d'une adresse SIP contact@l2-1.ephec-ti.be
