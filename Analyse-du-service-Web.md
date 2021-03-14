@@ -12,6 +12,11 @@
 * Intranet géré par le ERP web _(création d'un site intranet?)_
 
 # Solutions possibles
-Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttpd
+Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttpd : 
+| Apache  | NGINX | LightTPD |
+| :--------------- | :--------------- | :--------------- |
+| Aligné à gauche  | [color=#26B260] + [/color] Léger |  Aligné à droite |
+| Aligné à gauche  | <span style="color: #26B260"> + </span> Polyvalent |   Aligné à droite |
+| Aligné à gauche  | + Facilement configurable |    Aligné à droite |
 # Solution choisie + détails
 # Etapes de configuration
