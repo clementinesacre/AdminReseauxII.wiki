@@ -1,15 +1,15 @@
 # Sources 
 
 ## Analyse différents services
-* (1) : https://www.isc.org/bind/
-* (2) : https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
-* (3) : https://sunfox.org/blog/2007/03/17/opendns/
-* (4) : https://cosmo-games.com/dns-choisir/
-* (5) : https://fr.wikipedia.org/wiki/Cloudflare
-* (6) : https://www.dz-techs.com/fr/best-dns-providers-security#lwptoc3
-* (7) : https://fr.wikipedia.org/wiki/Mozilla_Public_License
-* (8) : https://www.commentcamarche.net/contents/533-les-rfc
-* (9) : https://fr.wikipedia.org/wiki/Anycast
+* (1) : https://fr.wikipedia.org/wiki/Mozilla_Public_License
+* (2) : https://www.isc.org/bind/
+* (3) : https://www.commentcamarche.net/contents/533-les-rfc
+* (4) : https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/
+* (5) : https://cosmo-games.com/dns-choisir/
+* (6) : https://sunfox.org/blog/2007/03/17/opendns/
+* (7) : https://www.dz-techs.com/fr/best-dns-providers-security#lwptoc3
+* (8) : https://fr.wikipedia.org/wiki/Anycast
+* (9) : https://fr.wikipedia.org/wiki/Cloudflare
 * (10) : https://fr.wikipedia.org/wiki/BIND
 * (11) : https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 * (12) : https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
