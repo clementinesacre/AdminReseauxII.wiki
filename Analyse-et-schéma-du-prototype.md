@@ -16,7 +16,7 @@ VPS-ikram : Zone INTERNE.
 ### SCHÉMA LOGIQUE
 Voici un premier schéma logique de notre réseau.
 
-![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_infrastructurev3.png)
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_infrastructurev6.png)
 
 Il y a plusieurs zones.
 
@@ -58,7 +58,7 @@ Chaque sous-réseau contient une adresse IP `192.168.0.0` et aura accès à la z
 
 ### SCHÉMA PRATIQUE
 
-![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseauv2.png)
+![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseauv3.png)
 
 Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
 
