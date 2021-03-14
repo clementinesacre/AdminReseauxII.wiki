@@ -1,3 +1,5 @@
 # Sources
 ## Analyse du service
 * https://stackshare.io/stackups/apache-httpd-vs-lighttpd-vs-nginx
+* https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/
+* https://www.monitis.com/blog/nginx-vs-lighttpd/
