@@ -84,8 +84,8 @@ Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au nive
 - [ ] Fichiers des configurations sont réalisés
 - [ ] Implémentation d'un docker-compose
 - [ ] Communications
-   - [ ] Chaque poste possède un identifiant SIP
-   - [ ] Départements peuvent joindre les autres départements
+   - [ ] Implémentation d'un identifiant SIP pour chaque poste
+   - [ ] Tous les départements peuvent joindre les autres départements
    - [ ] Directeur et secrétaire peuvent joindre tout le monde
    - [ ] Appel vers directeur sont rédirigés vers secrétaire 
    - [ ] Appel extérieur aboutit sur secrétaire
