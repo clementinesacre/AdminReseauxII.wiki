@@ -36,7 +36,7 @@ Cloudflare permet la confidentialité des données ([[5|https://github.com/cleme
 ## Solution choisie + détails
 
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
-De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet ([[10|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
+De plus, Bind9 est un des serveurs DNS les plus utilisés / populaires sur Internet ([[10|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
 Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows ([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base ([[12|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 
