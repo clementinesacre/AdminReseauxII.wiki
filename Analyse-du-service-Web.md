@@ -33,7 +33,7 @@ Pour le web server, nous avons décidé d'utiliser Apache qui est un des servers
   - [ ] Adresses et ports
   - [ ] Sécurité
   - [ ] Virtual hosts
-- [ ] Installer et configurer le serveur FTP (transfert de fichiers)
+- [ ] Installer et configurer le serveur SFTP (transfert de fichiers sécurisé)[*](https://memo-linux.com/mettre-en-place-un-serveur-sftp-sous-debian-8/)
 - [ ] Installer et configurer le serveur MySQL
   - [ ] Sécuriser l'installation :
     - [ ] Enlever l'accès anonyme
