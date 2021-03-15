@@ -21,7 +21,7 @@ Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public 
 <summary>Unbound</summary>
 Unbound est un résolveur DNS de validation, récursif et de mise en cache.
 L'implémentation C de Unbound est développée et maintenue par NLnet Labs. Elle est basée sur des idées et des algorithmes tirés d'un prototype Java développé par Verisign Labs, Nominet, Kirei et ep.net.
-Unbound est conçu comme un ensemble de composants modulaires, de sorte que la validation DNSSEC (DNS sécurisé) et les stub-resolvers (qui ne fonctionnent pas comme un serveur, mais sont liés à une application) sont facilement réalisables. (2x)
+Unbound est conçu comme un ensemble de composants modulaires, de sorte que la validation DNSSEC (DNS sécurisé) et les stub-resolvers (qui ne fonctionnent pas comme un serveur, mais sont liés à une application) sont facilement réalisables. ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
 </details>
 
 <details>
@@ -30,12 +30,12 @@ PowerDNS est un serveur DNS qui fonctionne sur la plupart des dérivés d'Unix. 
 PowerDNS fournit un DNS faisant autorité, une résolution DNS, une préparation à l'intégration en entreprise, une API pour fournir des zones et des enregistrements et un devTools de débogage.
  
 
-PowerDNS fournit des données DNS stockées dans des fichiers texte ou dans des bases de données tierces telles que MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase. (3x)
+PowerDNS fournit des données DNS stockées dans des fichiers texte ou dans des bases de données tierces telles que MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase. ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
 </details>
 
 <details>
 <summary>Dnsmasq</summary>
-Dnsmasq (pour DNS masquerade (11x)) est un transitaire DNS et un serveur DHCP léger et facile à configurer. Il est conçu pour fournir un DNS et, en option, un DHCP, à un petit réseau. Il peut servir les noms des machines locales qui ne sont pas dans le DNS global. Le serveur DHCP s'intègre au serveur DNS et permet aux machines avec des adresses allouées par DHCP d'apparaître dans le DNS avec des noms configurés soit dans chaque hôte, soit dans un fichier de configuration central.(5x) Dnsmasq prend en charge les normes Internet modernes telles que IPv6 et DNSSEC, l'amorçage du réseau avec prise en charge de BOOTP, PXE et TFTP. (11x)
+Dnsmasq (pour DNS masquerade ([[7|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])) est un transitaire DNS et un serveur DHCP léger et facile à configurer. Il est conçu pour fournir un DNS et, en option, un DHCP, à un petit réseau. Il peut servir les noms des machines locales qui ne sont pas dans le DNS global. Le serveur DHCP s'intègre au serveur DNS et permet aux machines avec des adresses allouées par DHCP d'apparaître dans le DNS avec des noms configurés soit dans chaque hôte, soit dans un fichier de configuration central.([[8|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]) Dnsmasq prend en charge les normes Internet modernes telles que IPv6 et DNSSEC, l'amorçage du réseau avec prise en charge de BOOTP, PXE et TFTP. ([[7|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
 </details>
 
 ## Comparatif
@@ -89,14 +89,14 @@ Dnsmasq (pour DNS masquerade (11x)) est un transitaire DNS et un serveur DHCP l�
 		<td></td>
 	</tr>
 </table>
-Sources utilisées : ([[14x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[9x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[3x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[15x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[17x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[21x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[20x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[5x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[11x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[12x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
+Sources utilisées : ([[9|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[10|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[12|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[13|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[14|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[8|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[7|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[15|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
 
 ## Solution choisie + détails
 
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
-De plus, Bind9 est un des serveurs DNS les plus utilisés / populaires sur Internet ([[10|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
-Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows ([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
-Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base ([[12|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
+De plus, Bind9 est un des serveurs DNS les plus utilisés / populaires sur Internet ([[16|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
+Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows ([[17|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
+Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base ([[18|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 
 ## Etapes de configuration
 
