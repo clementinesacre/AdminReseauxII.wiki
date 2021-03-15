@@ -92,4 +92,6 @@ Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionna
    - [ ] Préciser les deux fichiers de zone créés dans le named.conf.default-zones
 
 - [ ] Implémenter Bind en tant que résolveur
-   - [ ] à développer
+   - [ ] Création de la zone de recherche directe fresh.local, copier le modèle de zone db.local en le renommant en db.fresh.local
+   - [ ] Création de la zone de recherche inversée fresh.local
+   - [ ] Paramétrage de named.conf.local avec les zones
