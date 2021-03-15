@@ -33,6 +33,46 @@ Cloudflare est une entreprise américaine qui propose un réseau de distribution
 Cloudflare permet la confidentialité des données ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
 </details>
 
+## Comparatif
+<table>
+	<tr>
+		<th></th>
+		<th>Bind9</th>
+		<th>OpenDNS</th>
+		<th>DNSWatch</th>
+		<th>Cloudflare</th>
+	</tr>
+	<tr>
+		<th>Rapidité/performance</th>
+		<td>n/a</td>
+		<td>oui (18)</td>
+		<td>n/a</td>
+		<td>oui (22)</td>
+	</tr>
+	<tr>
+		<th>Stabilité</th>
+		<td>connu pour sa stabilité (11)</td>
+		<td>oui (19)</td>
+		<td>n/a</td>
+		<td>non (21)</td>
+	</tr>
+	<tr>
+		<th>Confidentialité des données</th>
+		<td>n/a</td>
+		<td>non (22)</td>
+		<td>oui</td>
+		<td>à moitié</td>
+	</tr>
+	<tr>
+		<th>Sécurité</th>
+		<td>à moitié</td>
+		<td>oui</td>
+		<td>à moitié</td>
+		<td>à moitié</td>
+	</tr>
+</table>
+(18)(19)(20)(21)(22)(23)
+
 ## Solution choisie + détails
 
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
