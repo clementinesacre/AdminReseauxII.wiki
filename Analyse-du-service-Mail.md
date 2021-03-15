@@ -23,26 +23,26 @@
 Postfix est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques. 
 Postfix a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique [[Sendmail|https://fr.wikipedia.org/wiki/Sendmail]].
 Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX, comme Mac OS X, NetBSD3, diverses distributions GNU/Linux, … .
-Postfix permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message. De plus, Postfix supporte le protocole IPv6 depuis sa version 2.24. ([[1|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
+Postfix permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message. De plus, Postfix supporte le protocole IPv6 depuis sa version 2.24. ([[1|https://fr.wikipedia.org/wiki/Postfix]])
 </details>
 
 <details>
 <summary>Agixen</summary>
 Axigen est un serveur de messagerie complet, doté d’un support technique qui offre vitesse, sécurité et fiabilité.
 Son système de stockage intelligent et à sécurité intégrée permet d'éviter toute interruption de service ou perte de données. Il assure une migration automatique à partir de n'importe quel serveur de messagerie tiers et permet d'élaborer des solutions plus performantes et plus attrayantes. 
-Les principaux services comprennent SMTP, IMAP ou POP3, serveur de liste, WebMail localisé dans plus de 20 langues, interface mobile Web Mail, journalisation ou rapports avancés, administration centralisée WEB ou CLI. ([[2|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
-Axigen est recommandé pour les petites entreprises, les projets d'intégration ou les environnements de test. ([[3|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
+Les principaux services comprennent SMTP, IMAP ou POP3, serveur de liste, WebMail localisé dans plus de 20 langues, interface mobile Web Mail, journalisation ou rapports avancés, administration centralisée WEB ou CLI. ([[2|https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html]])
+Axigen est recommandé pour les petites entreprises, les projets d'intégration ou les environnements de test. ([[3|https://www.axigen.com/mail-server/free/#free-mail-server]])
 </details>
 
 <details>
 <summary>SurgeMail</summary>
 SurgeMail est un serveur de messagerie de classe entreprise complet avec une messagerie intégrée basée sur le Web, une administration des comptes et du serveur basée sur le Web. 
-SurgeMail dispose de nombreuses fonctionnalités pour les systèmes à haute fiabilité, telles que la gestion de spams ([[4|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]]), la mise en miroir intégrée du serveur (=processus par lequel une réplique exacte d'un serveur est créée en permanence au moment de l'exécution. Utilisé pour la continuité des activités, la reprise après sinistre et la sauvegarde. ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])) et la prise en charge des configurations cluster et proxy, le stockage du courrier basé sur NFS, etc. ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
+SurgeMail dispose de nombreuses fonctionnalités pour les systèmes à haute fiabilité, telles que la gestion de spams ([[4|https://surgemail.com/]]), la mise en miroir intégrée du serveur (=processus par lequel une réplique exacte d'un serveur est créée en permanence au moment de l'exécution) ([[5|https://www.techopedia.com/definition/1156/server-mirroring]]) et la prise en charge des configurations cluster et proxy, le stockage du courrier basé sur NFS, etc. ([[6|https://netwinsite.com/surgemail/integrated.htm]])
 </details>
 
 <details>
 <summary>Exim</summary>
-Exim est un agent de transfert de courrier (MTA) utilisé sur les systèmes d'exploitation de type Unix. C’est un logiciel libre distribué sous les termes de la Licence Publique Générale [[GNU|https://en.wikipedia.org/wiki/GNU_General_Public_License]], et il a pour but d'être un agent de transfert de courrier général et flexible avec des facilités étendues pour vérifier le courrier électronique entrant. ([[7|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
+Exim est un agent de transfert de courrier (MTA) utilisé sur les systèmes d'exploitation de type Unix. C’est un logiciel libre distribué sous les termes de la Licence Publique Générale [[GNU|https://en.wikipedia.org/wiki/GNU_General_Public_License]], et il a pour but d'être un agent de transfert de courrier général et flexible avec des facilités étendues pour vérifier le courrier électronique entrant. ([[7|https://en.wikipedia.org/wiki/Exim]])
 </details>
 
 ## Comparatif
@@ -87,7 +87,7 @@ Exim est un agent de transfert de courrier (MTA) utilisé sur les systèmes d'ex
 		<td>oui</td>
 		<td>oui</td>
 		<td>oui</td>
-		<td>oui ([[8|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])</td>
+		<td>oui ([[8|http://netwinsite.com/surgemail/help/ipv6.htm]])</td>
 	</tr>
 	<tr>
 		<th>Support/documentation</th>
@@ -116,12 +116,12 @@ La plupart des informations reprises dans ce tableau proviennent de cette [[page
 ## Solutions choisies + détails
 
 Nous avons décidé d’implémenter **Postfix** au niveau de notre serveur mail. La principale raison est que Postfix possède énormément de documentation, ce qui rend la découverte et l’implémentation du service beaucoup plus abordables et claires.
-Postfix est également très simple à administrer, ce qui permet donc de mieux sécuriser, surtout que c’est un serveur de messagerie orienté sécurité. ([[9|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])([[10|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]]) De plus, Postfix ne possède pas de limite d’utilisateurs au delà de laquelle il faut payer (?? pas français).
+Postfix est également très simple à administrer, ce qui permet donc de mieux sécuriser, surtout que c’est un serveur de messagerie orienté sécurité. ([[9|http://www.linux-france.org/prj/edu/archinet/systeme/ch35s04.html]])([[10|https://linuxhint.com/postfix_vs_sendmail/]]) De plus, Postfix ne possède pas de limite d’utilisateurs au delà de laquelle il faut payer.
 
 
 
 L’utilisation de Postfix implique l’utilisation d’un autre serveur pour les protocoles IMAP et POP.
-Ce service est **Dovecot**. Dovecot est un serveur IMAP et POP3 open-source pour les systèmes d'exploitation de type Unix, écrit principalement dans un souci de sécurité. C’est un serveur de messagerie open-source léger, rapide et facile à configurer. ([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
+Ce service est **Dovecot**. Dovecot est un serveur IMAP et POP3 open-source pour les systèmes d'exploitation de type Unix, écrit principalement dans un souci de sécurité. C’est un serveur de messagerie open-source léger, rapide et facile à configurer. ([[11|https://en.wikipedia.org/wiki/Dovecot_(software)]])
 
 
 ## Etapes de configuration
@@ -144,3 +144,5 @@ Ce service est **Dovecot**. Dovecot est un serveur IMAP et POP3 open-source pour
 - [ ] Préciser le MX dans le SOA externe
 - [ ] Dans le firewall, préciser un port forward afin de rediriger l'accès aux mails vers le servermail
 - [ ] _Bonus : Implémenter et configurer un webmail_
+
+<h6>Toutes les sources peuvent être retrouvées [[ici|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]].</h6>
