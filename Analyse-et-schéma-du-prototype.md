@@ -76,7 +76,7 @@ Les ports exposés par les VPS sont indiqués dans le schéma précédent.
 Il serait possible de transposer les configurations dans l'entreprise.
 
 En travaillant avec le fichier `docker-compose` (notre cas), cela nous permet de travailler, d'une manière détournée, avec la "portabilité". 
-Dans notre cas, le container docker exécuté sur notre VPS sera exactement le même que le conteneur exécuté sur la machine de l'entreprise. Par conséquent, il n'y aura aucune / presque aucune variation entre les environnements de développement, de pré-production ou de production.
+Dans notre cas, le container docker exécuté sur notre VPS sera exactement le même que le container exécuté sur les machines de l'entreprise. Par conséquent, il n'y aura aucune / presque aucune variation entre les environnements de développement, de pré-production ou de production.
 
 De plus, les fichiers de configuration sont bien séparés et ils respectent une hiérarchie expliquée dans chacune des documentation de nos services ce qui permettra aussi de modifier facilement les configurations.
 
