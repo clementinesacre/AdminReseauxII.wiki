@@ -16,6 +16,7 @@
 * (13) : https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/
 * (14) : https://www.it-connect.fr/securiser-dns-bind9-serveur-unique%EF%BB%BF/#:~:text=La%20s%C3%A9curisation%20d'un%20serveur,lui%20demande%20de%20l'indiquer.
 * (15) : https://www.digitalocean.com/community/tutorials/a-comparison-of-dns-server-types-how-to-choose-the-right-dns-configuration
+* (16) https://blog.foulquier.info/tutoriels/systeme/installation-et-parametrage-d-un-resolveur-dns-avec-bind-9-sur-debian-7
 
 ## Installation Bind9
 * (16) : https://www.zeppelinux.es/instalacion-y-configuracion-de-bind9-en-debian/
