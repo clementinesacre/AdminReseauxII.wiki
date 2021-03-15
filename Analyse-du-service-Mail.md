@@ -4,7 +4,7 @@
 
 ### Cahier des charges
 
-“L’entreprise fournit une adresse mail à chacun de ses employés, au format nom.prenom@woodytoys.be. Elle dispose également d’adresse mail génériques, dont actuellement : — contact@woodytoys.be, redirigée chez la secrétaire — b2b@woodytoys.be, redirigée sur les commerciaux Les employés doivent pouvoir consulter leur courrier électronique et en envoyer à l’aide d’un client mail classique (i.e. pas webmail en interne) depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur mail en déplacement ou à domicile. ”
+“L’entreprise fournit une adresse mail à chacun de ses employés, au format nom.prenom@woodytoys.be. Elle dispose également d’adresse mail génériques, dont actuellement : — contact@woodytoys.be, redirigée chez la secrétaire — b2b@woodytoys.be, redirigée sur les commerciaux. Les employés doivent pouvoir consulter leur courrier électronique et en envoyer à l’aide d’un client mail classique (i.e. pas webmail en interne) depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur mail en déplacement ou à domicile. ”
 
 ### Demandes fonctionnelles
 
@@ -13,6 +13,8 @@
 * Possibilité de consulter le courrier électronique
 * Possibilité d’envoyer des mails via un client mail classique
 * Possibilité d’utiliser les adresses mails en déplacement ou à domicile
+* Le client mail et le serveur mail doivent implémenter les protocoles POP, IMAP et SMTP
+
 
 ## Solutions possibles
  
@@ -122,13 +124,10 @@ L’utilisation de Postfix implique l’utilisation d’un autre serveur pour le
 Ce service est **Dovecot**. Dovecot est un serveur IMAP et POP3 open-source pour les systèmes d'exploitation de type Unix, écrit principalement dans un souci de sécurité. C’est un serveur de messagerie open-source léger, rapide et facile à configurer. ([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail]])
 
 
-Nous avons également décidé de prendre un webmail afin de pouvoir accéder à ses mails depuis l'extérieur. Le webmail choisi est **Gmail**, via la fonctionnalité _Comptes et importation_. Nous avons choisi ce dernier pour sa facilité d'utilisation, son interface graphique très ergonomique et sa grande renommée.
-
 ## Etapes de configuration
 
 - [ ] Installer Postfix et l’implémenter (en tant que serveur SMTP) (spécifier la manière dont Postfix écoute le réseau, gestion du domaine, gérer les spams, …) 
 - [ ] Installer Dovecot et l’implémenter (en tant que serveur POP et IMAP)
-- [ ] Implémenter et configurer un webmail (pour pour gérer l'accès aux mails de l'extérieur)
 - [ ] Chaque employé doit possèder une adresse mail
 - [ ] Créer l'adresse 'contact@wtl2-1.ephec.be'
 - [ ] Rediriger les mails depuis contact@woodytoys.be vers b2b@woodytoys.be
@@ -144,3 +143,4 @@ Nous avons également décidé de prendre un webmail afin de pouvoir accéder à
 - [ ] Le service mail fonctionne également en IPv6
 - [ ] Préciser le MX dans le SOA externe
 - [ ] Dans le firewall, préciser un port forward afin de rediriger l'accès aux mails vers le servermail
+- [ ] _Bonus : Implémenter et configurer un webmail_
