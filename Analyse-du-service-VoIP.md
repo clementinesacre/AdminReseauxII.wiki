@@ -68,7 +68,7 @@ Issabel est Open Source.
 |+ Grande Flexibilité | + Flexible | + Flexible |
 |+ multifonctionnalité | - Pas multifonctionnel | + multifonctionnalité |
 |+ Open-source|+ Open-source (mais existe une version payante)|+ Open-source|
-|+ Compatible | - Compatible| + Compatible|
+|+ Compatible | + Compatible| + Compatible|
 |+ Grande communauté |||
 
 
