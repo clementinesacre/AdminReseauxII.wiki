@@ -18,10 +18,9 @@
 * (15) : https://thekelleys.org.uk/dnsmasq/doc.html
 * (16) : https://fr.wikipedia.org/wiki/BIND
 * (17) : https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
-* (18) : https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 
 
 ## Installation Bind9
-* (19) : https://www.zeppelinux.es/instalacion-y-configuracion-de-bind9-en-debian/
-* (20) : https://www.installerunserveur.com/configuration-bind9
+* (18) : https://www.zeppelinux.es/instalacion-y-configuracion-de-bind9-en-debian/
+* (19) : https://www.installerunserveur.com/configuration-bind9
 
