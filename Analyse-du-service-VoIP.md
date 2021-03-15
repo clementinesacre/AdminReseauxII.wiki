@@ -32,26 +32,22 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 
 Après quelques recherches, nous avons trouvé plusieurs solutions pour la réalisation d'un serveur VoIP.
 
-### **_ASTERSK_**
 
 <details>
-
+<summary><b>ASTERSIK</b></summary>
 Asterisk est un framework de communication open-source qui constitue la base de nombreux systèmes PBX commerciaux basés sur Asterisk et fournit les éléments de base nécessaires pour créer des solutions et des applications Asterisk personnalisées. Il est fort répandu et il est le leader sur le marché des PBX VoIP open source. Asterisk peut fonctionner sous Linux, BSD, OS X et Windows, et fonctionne avec la plupart des téléphones et softphones compatibles SIP.
 
 </details>
 
-### **_Trixbox_**
-
 <details>
-
-Tribox est un PBX basé sur le PBX open source Asterisk. Comme tout PBX, il permet d'interconnecter les téléphones internes d'une entreprise et de les connecter au réseau téléphonique classique. Étant un logiciel libre, il présente plusieurs avantages, comme la création de nouvelles fonctionnalités. Un élément très important est qu'il permet non seulement de se connecter à la téléphonie traditionnelle, mais qu'il offre également des services de VoIP. 
+<summary><b>Trixbox</b></summary>
+Trixbox est un PBX basé sur le PBX open source Asterisk. Comme tout PBX, il permet d'interconnecter les téléphones internes d'une entreprise et de les connecter au réseau téléphonique classique. Étant un logiciel libre, il présente plusieurs avantages, comme la création de nouvelles fonctionnalités. Un élément très important est qu'il permet non seulement de se connecter à la téléphonie traditionnelle, mais qu'il offre également des services de VoIP. 
 
 </details>
 
-### **_Issabel_**
 
 <details>
-
+<summary><b>ISSABEL</b></summary>
 Moins connu que les précédents, Issabel est un serveur de communications  qui regroupe la VoIP, le courrier électronique, la messagerie instantanée, le fax entre autres. Il dispose d'une interface Web et comprend des fonctionnalités telles qu'un logiciel de centre d'appels avec numérotation. Il est né de la migration des utilisateurs d'Elastix lorsque celle-ci a été rachetée par 3CX.
 
 La fonctionnalité d'Issabel est basée sur des projets libres tels qu'Elastix, Asterisk, FreePBX, HylaFAX, Openfire et Postfix.
