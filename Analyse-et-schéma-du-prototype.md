@@ -77,3 +77,4 @@ Dans notre cas, puisque nous travaillons avec des containers docker, il serait p
 
 Les fichiers sont bien séparés et ils respectent une hiérarchie expliquée dans chacune des documentation de nos services ce qui permettra de transposer facilement les configurations.
 
+Il est important de comprendre les configurations réalisées.
