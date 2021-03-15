@@ -13,3 +13,5 @@ https://es.wikipedia.org/wiki/Trixbox
 https://cipher.pe/web/nuestra-experiencia/50-asterisk-vs-freepbx-vs-elastix-vs-asterisknow-vs-3cx-vs-trixbox-asterisk-home.html
 
 https://www.sangoma.com/blog/asterisk-freepbx-difference/
+
+https://www.cozentic.com/que-es-pbx/
