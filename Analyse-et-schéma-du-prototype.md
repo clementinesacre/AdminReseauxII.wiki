@@ -49,7 +49,7 @@ Dans cette zone on retrouve :
 
 Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseau.
 
-Chaque sous-réseau contient une adresse IP `192.168.0.0` et aura accès à la zone interne ainsi que externe.
+Chaque sous-réseau contient une adresse IP et il aura accès à la zone interne ainsi que externe.
 
 **RÉPARTITION**
 
