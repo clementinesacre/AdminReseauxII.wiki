@@ -37,6 +37,8 @@ Après quelques recherches, nous avons trouvé plusieurs solutions pour la réal
 <summary><b>ASTERSIK</b></summary>
 Asterisk est un framework de communication open-source qui constitue la base de nombreux systèmes PBX commerciaux et fournit les éléments de base nécessaires pour créer des solutions et des applications Asterisk personnalisées. Il est fort répandue et il est le leader sur le marché des PBX VoIP open source. Asterisk peut fonctionner sous Linux, BSD, OS X et Windows, et fonctionne avec la plupart des téléphones et softphones compatibles SIP.
 
+Il permet la messagerie vocale, les files d'attente, les agents d'appels ainsi la distribution des appels.
+
 </details>
 
 <details>
