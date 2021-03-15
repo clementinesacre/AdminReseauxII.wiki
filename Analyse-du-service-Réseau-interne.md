@@ -82,7 +82,7 @@ De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet
 Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows (11).
 Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base (12).  
 
-Pour l'intranet, celui-ci va être implémenté par Apache (plus d'informations voir : [Web PUblic](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web)
+Pour l'intranet, celui-ci va être implémenté par Apache (plus d'informations voir : [Service Web](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web))
 
 ## Etapes de configuration
 
