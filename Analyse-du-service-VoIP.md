@@ -26,6 +26,7 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 * Mise en place d'un serveur VoIP
 * Un plan de numérotation
 * Connexion entre les différents départements
+* Mise en place d'un firewall (Attaques par force-brute sont récurrentes)
 
 
 ## Solutions possibles
