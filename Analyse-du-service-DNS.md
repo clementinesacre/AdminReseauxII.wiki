@@ -18,60 +18,78 @@ Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public 
 </details>
 
 <details>
-<summary>OpenDNS</summary>
-OpenDNS est un service cisco et DNS public ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). C’est un fournisseur de DNS donc c’est lui qui se charge de dire vers quelle adresse IP est dirigé chaque nom de domaine, et ce gratuitement ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
+<summary>Unbound</summary>
+Unbound est un résolveur DNS de validation, récursif et de mise en cache.
+L'implémentation C de Unbound est développée et maintenue par NLnet Labs. Elle est basée sur des idées et des algorithmes tirés d'un prototype Java développé par Verisign Labs, Nominet, Kirei et ep.net.
+Unbound est conçu comme un ensemble de composants modulaires, de sorte que la validation DNSSEC (DNS sécurisé) et les stub-resolvers (qui ne fonctionnent pas comme un serveur, mais sont liés à une application) sont facilement réalisables. (2x)
 </details>
 
 <details>
-<summary>DNSWatch</summary>
-DNSWatch est un fournisseur DNS sensible à la sécurité. Il est entièrement gratuit pour tous les utilisateurs, et n’offre pas de packages groupés comme OpenDNS. Mais il ne surveille aucune requête DNS ([[7|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
+<summary>PowerDNS</summary>
+PowerDNS est un serveur DNS qui fonctionne sur la plupart des dérivés d'Unix. PowerDNS propose un grand nombre de backends différents, allant de simples fichiers de zone de style BIND à des bases de données relationnelles et des algorithmes d'équilibrage de charge/de basculement. Un récurseur DNS est également inclus dans un programme séparé.
+PowerDNS fournit un DNS faisant autorité, une résolution DNS, une préparation à l'intégration en entreprise, une API pour fournir des zones et des enregistrements et un devTools de débogage.
+ 
+
+PowerDNS fournit des données DNS stockées dans des fichiers texte ou dans des bases de données tierces telles que MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase. (3x)
 </details>
 
 <details>
-<summary>Cloudflare</summary>
-Cloudflare est une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité Internet et des services distribués de serveurs de noms de domaine. Cloudflare propose un serveur de noms de domaine gratuit pour tous les clients qui fonctionnent sur un réseau anycast (anycast = technique d'adressage et de routage permettant de rediriger les données vers le serveur informatique le « plus proche » ou le « plus efficace » selon la politique de routage ([[8|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])) ([[9|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
-Cloudflare permet la confidentialité des données ([[5|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
+<summary>Dnsmasq</summary>
+Dnsmasq (pour DNS masquerade (11x)) est un transitaire DNS et un serveur DHCP léger et facile à configurer. Il est conçu pour fournir un DNS et, en option, un DHCP, à un petit réseau. Il peut servir les noms des machines locales qui ne sont pas dans le DNS global. Le serveur DHCP s'intègre au serveur DNS et permet aux machines avec des adresses allouées par DHCP d'apparaître dans le DNS avec des noms configurés soit dans chaque hôte, soit dans un fichier de configuration central.(5x) Dnsmasq prend en charge les normes Internet modernes telles que IPv6 et DNSSEC, l'amorçage du réseau avec prise en charge de BOOTP, PXE et TFTP. (11x)
 </details>
 
 ## Comparatif
 <table>
 	<tr>
-		<th></th>
 		<th>Bind9</th>
-		<th>OpenDNS</th>
-		<th>DNSWatch</th>
-		<th>Cloudflare</th>
+		<th>Unbound</th>
+		<th>PowerDNS</th>
+		<th>Dnsmasq</th>
 	</tr>
 	<tr>
-		<th>Rapidité/performance</th>
-		<td>n/a</td>
-		<td>oui (18)</td>
-		<td>n/a</td>
-		<td>oui (22)</td>
+		<td>+ Utilisé par 70% des serveurs DNS - réputé</td>
+		<td>+ Très sécurisé</td>
+		<td>+ Très sécurisé</td>
+		<td>+ Facile à configurer</td>
 	</tr>
 	<tr>
-		<th>Stabilité</th>
-		<td>connu pour sa stabilité (11)</td>
-		<td>oui (19)</td>
-		<td>n/a</td>
-		<td>non (21)</td>
+		<td>+ Documentation très complète</td>
+		<td>+ Très rapide</td>
+		<td>+ Grand nombre de backend différents</td>
+		<td>+ Fourni aussi du DHCP et du TFTP</td>
 	</tr>
 	<tr>
-		<th>Confidentialité des données</th>
-		<td>n/a</td>
-		<td>non (22)</td>
-		<td>oui</td>
-		<td>à moitié</td>
+		<td>+ Couvre toutes les fonctionnalités DNS de base</td>
+		<td>+ Supporte sur FreeBSD, OpenBSD, NetBSD, Linux et Windows</td>
+		<td>+ Facile à configurer</td>
+		<td>+ Met en cache toutes les requêtes DNS, donc plus rapide</td>
 	</tr>
 	<tr>
-		<th>Sécurité</th>
-		<td>à moitié</td>
-		<td>oui</td>
-		<td>à moitié</td>
-		<td>à moitié</td>
+		<td>+ Supporte Linux, NetBSD, FreeBSD, OpenBSD, macOs et Windows</td>
+		<td>- Peu de documentation</td>
+		<td>+ Fonctionne sur la plupart des dérivés d'Unix</td>
+		<td>+ Fait pour les petites réseaux</td>
+	</tr>
+	<tr>
+		<td>+ Supporte DNSSEC</td>
+		<td></td>
+		<td>+ Pour les petites installations</td>
+		<td>- Documentation moyenne</td>
+	</tr>
+	<tr>
+		<td>- Lourd en terme de code donc plus lent</td>
+		<td></td>
+		<td>+- Documentation correcte</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>- Compliqué à configurer</td>
+		<td></td>
+		<td></td>
+		<td></td>
 	</tr>
 </table>
-(18)(19)(20)(21)(22)(23)
+Sources utilisées : ([[14x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[9x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[3x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[11|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[15x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[17x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[21x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[20x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[5x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[11x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[12x|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
 
 ## Solution choisie + détails
 
