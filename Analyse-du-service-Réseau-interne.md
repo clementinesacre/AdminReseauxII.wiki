@@ -11,6 +11,7 @@
 * Plan d’adressage IP
 * Mettre en place un contrôle de trafic web généré par les employés
 * Gestion des identités des employés au niveau des services internes
+* Intranet géré par le ERP web
 
 ## Solutions possibles
 
@@ -79,7 +80,9 @@ Cloudflare permet la confidentialité des données (4).
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
 De plus, Bind9 est un des serveur DNS les plus utilisé / populaire sur Internet (10). 
 Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows (11).
-Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base (12).
+Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base (12).  
+
+Pour l'intranet, celui-ci va être implémenté par Apache (plus d'informations voir : 
 
 ## Etapes de configuration
 
