@@ -14,6 +14,45 @@
 
 ## Solutions possibles
 
+<table>
+	<tr>
+		<th></th>
+		<th>Bind9</th>
+		<th>OpenDNS</th>
+		<th>DNSWatch</th>
+		<th>Cloudflare</th>
+	</tr>
+	<tr>
+		<th>Rapidité/performance</th>
+		<td>n/a</td>
+		<td>oui (18)</td>
+		<td>n/a</td>
+		<td>oui (22)</td>
+	</tr>
+	<tr>
+		<th>Stabilité</th>
+		<td>connu pour sa stabilité (11)</td>
+		<td>oui (19)</td>
+		<td>n/a</td>
+		<td>non (21)</td>
+	</tr>
+	<tr>
+		<th>Confidentialité des données</th>
+		<td>n/a</td>
+		<td>non (22)</td>
+		<td>oui</td>
+		<td>à moitié</td>
+	</tr>
+	<tr>
+		<th>Sécurité</th>
+		<td>à moitié</td>
+		<td>oui</td>
+		<td>à moitié</td>
+		<td>à moitié</td>
+	</tr>
+</table>
+(18)(19)(20)(21)(22)(23)
+
 <details>
 <summary>Bind9</summary>
 Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre (7)). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] (1). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. (8)) pour implémenter le protocole DNS (2).
