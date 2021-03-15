@@ -27,3 +27,16 @@ Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttp
 # Solution choisie + détails
 Pour le web server, nous avons décidé d'utiliser Apache qui est un des servers web les plus populaire. Les avantages repris plus haut nous ont permis de réaliser notre choix. La documentation est primordiale dans le cadre du projet, celle-ci nous permettra de bien implémenter notre server et nous aidera en cas de bug. Les inconvénients d'un sevrer Apache ne sont pas conséquents dans le cadre du projet.
 # Etapes de configuration
+- [ ] Installer Apache avec php5 (module PHP), php5-dev (fichiers de développements nécessaires pour certains modules), php5-gd (librairie GD, pour manipuler les images) et apache2-utils (quelques utilitaires)
+- [ ] Configurer Apache :
+  - [ ] Adresses et ports
+  - [ ] Sécurité
+  - [ ] Virtual hosts
+- [ ] Installer et configurer le serveur FTP (transfert de fichiers)
+- [ ] Installer et configurer le serveur MySQL
+  - [ ] Sécuriser l'installation :
+    - [ ] Enlever l'accès anonyme
+    - [ ] Empêcher l'accès root depuis un autre ordinateur
+    - [ ] Supprimer la base de donnée de test et son accès
+    - [ ] Changer le mot de passe
+- [ ] Installer PhpMyAdmin (permet la création d'utilisateurs avec privilèges sur la base de données)
