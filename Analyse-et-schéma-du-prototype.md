@@ -1,5 +1,5 @@
 ## Division des VPS
-Nous avons décidé de séparer les différents services dans nos VPS correspondants. Tous les services qui ne doivent pas être accessible depuis l'extérieur son regrouper dans un même VPS.
+Nous avons décidé de séparer les différents services dans nos VPS correspondants. Tous les services qui ne doivent pas être accessible depuis l'extérieur sont regrouper dans un même VPS.
 
 Concernant les autres services, ils seront repartis sur les 2 autres VPS.
 
