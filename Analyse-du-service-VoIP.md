@@ -75,7 +75,7 @@ Issabel est Open Source.
 
 Pour le service VoIP, nous avons décidé de choisir Asterisk et ce, pour plusieurs raisons.
 
-Asterisk est fort répandu et Open-Source même s'il est vrai qu'il possède une documentation assez minimaliste si l'on compare à d'autres services qui seront utilisé dans ce projet et ne comprend que la configuration de base. Malgré cela, il possède une grande communauté derrière lui et ils proposent du 'contenu' comme tutoriels et autres, ce qui permet de mieux comprendre son utilisation. Des mise à jours sont réalisées assez souvent ce qui indique qu'il est bien maintenu.
+Asterisk est fort répandu et Open-Source même s'il est vrai qu'il possède une documentation assez minimaliste si l'on compare à d'autres services qui seront utilisés dans ce projet et ne comprend que la configuration de base. Malgré cela, il possède une grande communauté derrière lui et ils proposent du 'contenu' comme tutoriels et autres, ce qui permet de mieux comprendre son utilisation. Des mises à jour sont réalisées assez souvent ce qui indique qu'il est bien maintenu.
 
 Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au niveau d'e-mails ce qui correspond à nos besoins pour le projet.
 
