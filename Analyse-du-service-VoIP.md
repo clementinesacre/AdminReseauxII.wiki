@@ -95,7 +95,7 @@ Il nous permet de créer de nouveaux utilisateurs tant au niveau VoIP qu'au nive
 
 ## Plan de numérotation
 
-Chaque département est séparé dans des groupes différents ( chaque groupe possède un numéro différent ), cela nous permettra de gérer les différentes communication plus facilement.
+Chaque département est séparé dans des groupes différents ( chaque groupe possède un numéro différent ), cela nous permettra de gérer les différentes communications plus facilement.
 
 Nous pourrons limiter les appels en fonction des besoins décrits précédemment (voir [Cahier des charges](#cahierdescharges)). Par exemple, n'importe qui voudra contacter la direction devra passer par le secrétariat.
 
