@@ -130,7 +130,7 @@ Nous avons également décidé de prendre un webmail afin de pouvoir accéder à
 - [ ] Installer Dovecot et l’implémenter (en tant que serveur POP et IMAP)
 - [ ] Implémenter et configurer un webmail (pour pour gérer l'accès aux mails de l'extérieur)
 - [ ] Chaque employé doit possèder une adresse mail
-- [ ] Créer l'adresse 'contact@wtX.ephec.be'
+- [ ] Créer l'adresse 'contact@wtl2-1.ephec.be'
 - [ ] Rediriger les mails depuis contact@woodytoys.be vers b2b@woodytoys.be
 - [ ] Implémenter un annuaire afin de lier les boites mail à une gestion centralisée des identités
 - [ ] Les boites mail doivent être consultables
