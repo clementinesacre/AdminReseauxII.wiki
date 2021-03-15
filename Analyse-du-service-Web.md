@@ -21,7 +21,9 @@ Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttp
 | + Open-source   | + Rapide | + Monothread (peu de consommation de mémoire) |
 |+ Mise à jour régulière | + Beaucoup de documentation | + Utilisé par Youtube et Wikipedia |
 | + Flexible | | |
-| - Trop d’options de configuration| | |
+|+ Multiplateforme | |
+|- Trop d’options de configuration| | |
 |- Problèmes de performances sur les sites web avec un énorme trafic | | |
 # Solution choisie + détails
+Pour le web server, nous avons décidé d'utiliser Apache qui est un des servers web les plus populaire. Les avantages repris plus haut nous ont permis de réaliser notre choix. La documentation est primordiale dans le cadre du projet, celle-ci nous permettra de bien implémenter notre server et nous aidera en cas de bug. Les inconvénients d'un sevrer Apache ne sont pas conséquents dans le cadre du projet.
 # Etapes de configuration
