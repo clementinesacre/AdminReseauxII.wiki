@@ -65,3 +65,5 @@ Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (p
 Comme indiqué précédemment, nos VPS sont divisé comme suit. 
 * Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
 * Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
+
+Les ports exposé par les VPS sont indiqués dans le schéma précédent.
