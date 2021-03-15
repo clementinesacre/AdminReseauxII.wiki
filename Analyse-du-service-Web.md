@@ -39,4 +39,4 @@ Pour le web server, nous avons décidé d'utiliser Apache qui est un des servers
     - [ ] Empêcher l'accès root depuis un autre ordinateur
     - [ ] Supprimer la base de donnée de test et son accès
     - [ ] Changer le mot de passe
-- [ ] Installer PhpMyAdmin (permet la création d'utilisateurs avec privilèges sur la base de données)
+- [ ] Installer et configurer PhpMyAdmin (permet la création d'utilisateurs avec privilèges sur la base de données)
