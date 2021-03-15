@@ -41,3 +41,5 @@ Pour le web server, nous avons décidé d'utiliser Apache qui est un des servers
     - [ ] Supprimer la base de donnée de test et son accès
     - [ ] Changer le mot de passe
 - [ ] Installer et configurer PhpMyAdmin (permet la création d'utilisateurs avec privilèges sur la base de données)[*](http://sdz.tdct.org/sdz/apprenez-a-installer-un-serveur-web-sous-debian.html)
+
+<h6>Toutes les sources peuvent être retrouvées [[ici|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Web]].</h6>
