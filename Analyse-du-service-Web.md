@@ -12,7 +12,7 @@
 
 # Solutions possibles
 Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttpd[*](https://ns1.com/resources/bind-dns-pros-cons-and-alternatives) : 
-| Apache[*](https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/)  | NGINX | LightTPD[*](https://www.monitis.com/blog/nginx-vs-lighttpd/)|
+| Apache[*](https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/)  | NGINX[*](https://www.monitis.com/blog/nginx-vs-lighttpd/) | LightTPD[*](https://www.monitis.com/blog/nginx-vs-lighttpd/)|
 | :--------------- | :--------------- | :--------------- |
 | + Très populaire  | + Léger | + Léger |
 | + Flexibilité de configuration | + Polyvalent | + Polyvalent  |
