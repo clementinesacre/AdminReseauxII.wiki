@@ -60,14 +60,17 @@ Issabel est Open Source.
 
 </details>
 
+| Asterisk  | Trixbox | Issabel |
+| :--------------- | :--------------- | :--------------- |
+| + Très populaire  | - Populaire | - Populaire |
+|- Ancien |- Ancien| + Récent|
+|+ Documentation | - Documentation | + Documentation|
+|+ Grande Flexibilité | + Flexible | + Flexible |
+|+ multifonctionnalité | - Pas multifonctionnel | + multifonctionnalité |
+|+ Open-source|+ Open-source (mais existe une version payante)|+ Open-source|
+|+ Compatible | - Compatible| + Compatible|
+|+ Grande communauté |||
 
-### **_Skype Connect_**
-
-<details>
-
-Skype Connect est un système PBX SIP proposé pour les professionnels avec un système de location de canaux et est basé sur le Cloud PBX. Malheureusement il n'est pas open source.
-
-</details>
 
 
 ## Solution choisie + détails
