@@ -9,7 +9,7 @@
 * Mise en place s'un serveur web et d'une application générant les pages web (PHP)
 * Mise en place du site b2b.woodytoys.be
 * Mise en place du site www.woodytoys.be
-* Intranet géré par le ERP web _(création d'un site intranet?)_
+
 
 # Solutions possibles
 Parmi les nombreux serveurs web existants on retrouve Apache, NGINX et Lighthttpd : 
