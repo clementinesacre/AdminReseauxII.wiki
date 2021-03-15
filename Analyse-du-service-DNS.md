@@ -93,10 +93,11 @@ Sources utilisées : ([[9|https://github.com/clementinesacre/AdminReseauxII/wiki
 
 ## Solution choisie + détails
 
-Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. La première raison pour laquelle nous l’avons choisi est que nous avons déjà pu exploiter celui-ci lors du premier quadrimestre, ce qui signifie que nous possédons déjà certaines bases dans le domaine. 
-De plus, Bind9 est un des serveurs DNS les plus utilisés / populaires sur Internet ([[16|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]). 
-Troisièmement, Bind9 possède une bonne prise en charge des plates-formes, il prend en charge Linux, NetBSD, FreeBSD, OpenBSD, macOS et Windows ([[17|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
-Et enfin, c’est l’un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base ([[18|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]]).
+Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. 
+
+
+BIND (Berkeley Internet Name Domain) est le serveur DNS le plus utilisé de nos jours. Il est totalement open-source et fournit beaucoup de fonctionnalités (IPv6, DNSSEC, …). De plus, Bind offre de nombreux outils permettant la gestion d’un name serveur (nslookup, dig, host, …). Les avantages de Bind sont nombreux, par exemple, le fait qu’il soit populaire signifie qu’il a une large communauté et donc une bonne documentation. De plus, Bind est reconnu comme étant un serveur stable, il est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base. Bind peut également être implémenté sur différents systèmes d’exploitation (Linux, Windows, macOS, …). ([[17|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])
+
 
 ## Etapes de configuration
 
