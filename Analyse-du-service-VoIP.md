@@ -40,7 +40,7 @@ Asterisk est un framework de communication open-source qui constitue la base de 
 </details>
 
 <details>
-<summary><b>Trixbox</b></summary>
+<summary><b>TRIXBOX</b></summary>
 Trixbox est un PBX basé sur le PBX open source Asterisk. Comme tout PBX, il permet d'interconnecter les téléphones internes d'une entreprise et de les connecter au réseau téléphonique classique. Étant un logiciel libre, il présente plusieurs avantages, comme la création de nouvelles fonctionnalités. Un élément très important est qu'il permet non seulement de se connecter à la téléphonie traditionnelle, mais qu'il offre également des services de VoIP. 
 
 </details>
