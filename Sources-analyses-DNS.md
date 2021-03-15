@@ -16,6 +16,13 @@
 * (13) : https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/
 * (14) : https://www.it-connect.fr/securiser-dns-bind9-serveur-unique%EF%BB%BF/#:~:text=La%20s%C3%A9curisation%20d'un%20serveur,lui%20demande%20de%20l'indiquer.
 * (15) : https://www.digitalocean.com/community/tutorials/a-comparison-of-dns-server-types-how-to-choose-the-right-dns-configuration
+* (18) : https://old.liewcf.com/opendns-7884/
+* (19) : https://www.actonline.ws/opendns-vs-google-dns/
+* (20) : https://www.watchguard.com/help/docs/help-center/en-US/Content/en-US/Fireware/services/dnswatch/dnswatch_intro_c.html
+* (21) : https://innozilla.com/cloudflare-pros-and-cons/
+* (22) : https://securitytrails.com/blog/dns-servers-privacy-security
+* (23) : https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
+
 
 ## Installation Bind9
 * (16) : https://www.zeppelinux.es/instalacion-y-configuracion-de-bind9-en-debian/
