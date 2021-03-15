@@ -6,3 +6,4 @@
 * https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/
 * http://fabienveyrat.fr/serveur/configurer-serveur-web-debian/
 * http://sdz.tdct.org/sdz/apprenez-a-installer-un-serveur-web-sous-debian.html
+* http://www.jdfineart.com/avantages-et-inconvenients-a-chargement-du-serveur-apache-24.html
