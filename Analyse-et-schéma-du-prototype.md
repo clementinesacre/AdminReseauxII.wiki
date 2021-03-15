@@ -70,3 +70,10 @@ Comme indiqué précédemment, nos VPS sont divisé comme suit.
 * Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
 
 Les ports exposés par les VPS sont indiqués dans le schéma précédent.
+
+### Configuration transposable
+
+Dans notre cas, puisque nous travaillons avec des containers docker, il serait possible de transposer les configurations dans l'entreprise.
+
+Les fichiers sont bien séparés et ils respectent une hiérarchie expliquée dans chacune des documentation de nos services ce qui permettra de transposer facilement les configurations.
+
