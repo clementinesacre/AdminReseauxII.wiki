@@ -32,6 +32,7 @@ Dans cette zone on retrouve :
 * Le **_SOA Interne_** qui est le responsable de toutes les informations concernant la zone.
 * Le site web **_ERP_** uniquement accessible sur le réseau interne.
 * Le **_Resolveur_** qui est le serveur qui se charge de répondre aux requêtes récursives des clients.
+* La **_Base de donnée_** contenant les données sensibles.
 
 #### DMZ
  
