@@ -6,7 +6,7 @@
 
 “L’entreprise fournit une adresse mail à chacun de ses employés, au format nom.prenom@woodytoys.be. Elle dispose également d’adresse mail génériques, dont actuellement : — contact@woodytoys.be, redirigée chez la secrétaire — b2b@woodytoys.be, redirigée sur les commerciaux. Les employés doivent pouvoir consulter leur courrier électronique et en envoyer à l’aide d’un client mail classique (i.e. pas webmail en interne) depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur mail en déplacement ou à domicile. ”
 
-### Demandes fonctionnelles
+### Eléments techniques
 
 * Implémenter un serveur mail
 * Mettre en place des adresses mails pour chacun des employés au format nom.prenom@woodytoys.be, ainsi que des adresses mails génériques ( contact@woodytoys.be et b2b@woodytoys.be)
