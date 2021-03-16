@@ -77,7 +77,7 @@ Il serait possible de transposer facilement les configurations vers l'entreprise
 
 D'abord, nos fichiers de configuration se trouvent visibles sur notre repository GitHub et chaque fichier de configuration se trouve à l'intérieur de son dossier correspondant.
 
-Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables facilement puisque les fichiers de configurations seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait y avoir de problème pour les transposé dans l'entreprise.
+Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables facilement puisque les fichiers de configuration seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait pas y avoir de problème pour les transposer dans l'entreprise.
 
 > Il est important de comprendre les configurations réalisées pour les différents services et de respecter la documentation fournie.
 
