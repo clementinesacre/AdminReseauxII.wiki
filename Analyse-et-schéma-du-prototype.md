@@ -73,13 +73,12 @@ Les ports exposés par les VPS sont indiqués dans le schéma précédent.
 
 ### Configuration transposable
 
-Il serait possible de transposer les configurations dans l'entreprise.
+Il serait possible de transposer facilement les configurations vers l'entreprise.
 
-En travaillant avec le fichier `docker-compose` (notre cas), cela nous permet de travailler, d'une manière détournée, avec la "portabilité". 
-Dans notre cas, le container docker exécuté sur notre VPS sera exactement le même que le container exécuté sur les machines de l'entreprise. Par conséquent, il n'y aura aucune / presque aucune variation entre les environnements de développement, de pré-production ou de production.
+D'abord, nos fichiers de configuration se trouvent visibles sur notre repository GitHub et chaque fichier de configuration se trouve à l'intérieur de son dossier correspondant.
 
-De plus, les fichiers de configuration sont bien séparés et ils respectent une hiérarchie expliquée dans chacune des documentation de nos services ce qui permettra aussi de modifier facilement les configurations.
+Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables facilement puisque les fichiers de configurations seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait y avoir de problème pour les transposé dans l'entreprise.
 
-> Il est important de comprendre les configurations réalisées pour les différents services et de respecter la documentation.
+> Il est important de comprendre les configurations réalisées pour les différents services et de respecter la documentation fournie.
 
 <h6>Toutes les sources peuvent être retrouvées [[ici|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-prototype]].</h6>
