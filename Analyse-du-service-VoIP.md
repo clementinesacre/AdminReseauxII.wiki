@@ -28,7 +28,7 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 * Connexion entre les différents départements
 * Connexion du réseau interne vers Internet et inversement.
 
-   > Besoin d'un PBAX qui permet de relier des lignes internes au réseau public
+   > Configuration d'un PBAX qui permet de relier des lignes internes au réseau public
 
    > Configuration du SOA-externe afin de permettre les connexions du réseau public vers les lignes internes (Ajout des RR SRV dans le fichier de zone)
 
