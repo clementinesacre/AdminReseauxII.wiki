@@ -16,12 +16,19 @@ Le SOA interne est le responsable de toutes les informations concernant cette zo
 
 <details>
 <summary>Bind9</summary>
-Le serveur DNS Bind a la particularité d’être à peu près aussi vieux qu’Internet, c’est assez logiquement la référence du secteur.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/) Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre ([[1|https://fr.wikipedia.org/wiki/Mozilla_Public_License]])). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] ([[2|https://www.isc.org/bind/]]). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. ([[3|https://www.commentcamarche.net/contents/533-les-rfc]])) pour implémenter le protocole DNS ([[4|https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/]]). 
+Le serveur DNS Bind a la particularité d’être à peu près aussi vieux qu’Internet, c’est assez logiquement la référence du secteur.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/) 
+
+Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre ([[1|https://fr.wikipedia.org/wiki/Mozilla_Public_License]])). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] ([[2|https://www.isc.org/bind/]]). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. ([[3|https://www.commentcamarche.net/contents/533-les-rfc]])) pour implémenter le protocole DNS ([[4|https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/]]). 
+
+Les serveurs BIND9 peuvent être récursifs, c’est-à-dire interroger tour à tour les serveurs DNS nécessaires jusqu'à obtenir la réponse, et la transmettre à leur client.[*](https://doc.ubuntu-fr.org/bind9)
+En tant que serveur maitre primaire (= serveur autoritaire), BIND9 lit les données d'une zone dans un fichier sur son serveur hôte et il fait autorité pour cette zone.[*](https://guide.ubuntu-fr.org/server/dns-configuration.html)
 </details>
 
 <details>
 <summary>Unbound</summary>
-Le deuxième résolveur DNS le plus utilisé est sans doute Unbound.[*](https://www.bortzmeyer.org/unbound.html) Unbound est un résolveur DNS de validation, récursif et de mise en cache.
+Le deuxième résolveur DNS le plus utilisé est sans doute Unbound.[*](https://www.bortzmeyer.org/unbound.html) 
+
+Unbound est un résolveur DNS de validation, récursif et de mise en cache.
 L'implémentation C de Unbound est développée et maintenue par NLnet Labs. Elle est basée sur des idées et des algorithmes tirés d'un prototype Java développé par Verisign Labs, Nominet, Kirei et ep.net.
 
 Unbound est conçu comme un ensemble de composants modulaires, de sorte que la validation DNSSEC (DNS sécurisé) et les stub-resolvers (qui ne fonctionnent pas comme un serveur, mais sont liés à une application) sont facilement réalisables. ([[5|https://alternativeto.net/software/unbound/about/]])
