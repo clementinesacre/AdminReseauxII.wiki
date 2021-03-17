@@ -114,7 +114,7 @@ BIND (Berkeley Internet Name Domain) est le serveur DNS le plus utilisé de nos 
     - [ ] Fichier de zone reverse
         - [ ] NS
         - [ ] PTR
-- [ ] Configurer la délégation au niveau de la zone parent en envoyant les informations nécessaires au professeur
+- [ ] Configurer la délégation au niveau de la zone parent en envoyant les informations nécessaires au professeur (NS du SOA + gluerecord)
 - [ ] Le NS est joignable sur le port 53 (TCP/UDP)
 - [ ] Le NS répond aux requêtes DNS sur la zone wtl2-1
 - [ ] Le NS ne répond pas aux requêtes DNS pour d’autres zones
