@@ -115,13 +115,10 @@ Odoo est initialement un progiciel open-source de gestion intégré comprenant d
 
 
 ## Solution choisie + détails
-
+### SOA et résolveur
 Nous avons décidé d’implémenter **Bind9** au niveau de nos différents DNS. 
-
-
 BIND (Berkeley Internet Name Domain) est le serveur DNS le plus utilisé de nos jours. Il est totalement open-source et fournit beaucoup de fonctionnalités (IPv6, DNSSEC, …). De plus, Bind offre de nombreux outils permettant la gestion d’un name serveur (nslookup, dig, host, …). Les avantages de Bind sont nombreux, par exemple, le fait qu’il soit populaire signifie qu’il a une large communauté et donc une bonne documentation. De plus, Bind est reconnu comme étant un serveur stable, il est l'un des seuls serveurs DNS qui couvre toutes les fonctionnalités DNS de base. Bind peut également être implémenté sur différents systèmes d’exploitation (Linux, Windows, macOS, …). ([[17|https://ns1.com/resources/bind-dns-pros-cons-and-alternatives]])
- 
-
+### ERP web 
 Pour l'intranet, celui-ci va être implémenté par Apache (plus d'informations voir : [Service Web](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web))
 
 ## Etapes de configuration
