@@ -90,7 +90,9 @@ Dnsmasq (pour DNS masquerade ([[7|https://en.wikipedia.org/wiki/Dnsmasq]])) est 
 	</tr>
 </table>
 Sources utilisées : ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[7|https://en.wikipedia.org/wiki/Dnsmasq]])([[8|https://alternativeto.net/software/dnsmasq/about/]])([[9|https://dnswatch.com/dns-docs/UNBOUND/]])([[10|https://doc.powerdns.com/authoritative/security.html]])([[11|https://doc.powerdns.com/]])([[12|https://ns1.com/resources/bind-dns-pros-cons-and-alternatives]])([[13|https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software]])([[14|https://alanporter.com/blog/2014-03-09/dnsmasq-unbound]])([[15|https://thekelleys.org.uk/dnsmasq/doc.html]])
+
 ### Intranet
+
 Voir les solutions possibles [ici](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web).
 
 ## Solution choisie + détails
