@@ -26,7 +26,7 @@ Il y a plusieurs zones.
 - Zone [ENTREPRISE](#entreprise)
 #### Interne
 
-Cette zone est la zone sécurisé, dans lequel on retrouve tous les services internes à l'entreprise ainsi que les données qualifiées comme "sensibles".
+Cette zone est la zone sécurisée, dans laquelle on retrouve tous les services internes à l'entreprise ainsi que les données qualifiées comme "sensibles".
 
 Dans cette zone on retrouve : 
 * Le **_SOA Interne_** qui est le responsable de toutes les informations concernant la zone.
@@ -38,7 +38,7 @@ Dans cette zone on retrouve :
 
 #### DMZ
  
-Cette zone est la zone dites "Démilitarisée" et elle contient tous les services qui sont accessible aussi bien depuis l'extérieur que l'intérieur.
+Cette zone est la zone dite "DMZ" et elle contient tous les services qui sont accessibles aussi bien depuis l'extérieur que l'intérieur.
 
 Dans cette zone on retrouve : 
 * Le **_SOA Externe_** qui est le responsable de toutes les informations concernant la zone.
@@ -47,7 +47,7 @@ Dans cette zone on retrouve :
 
 #### Entreprise
 
-Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseau.
+Cette zone est la zone 'Entreprise' et qui contient plusieurs sous-réseaux.
 
 Chaque sous-réseau contient une adresse IP et il aura accès à la zone interne ainsi que externe.
 
@@ -63,12 +63,12 @@ Chaque sous-réseau contient une adresse IP et il aura accès à la zone interne
 
 ![](https://github.com/clementinesacre/AdminReseauxII/blob/main/img/schema_reseauv4.png)
 
-Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
+Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'informations [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
 
-Comme indiqué précédemment, nos VPS sont divisé comme suit : 
+Comme indiqué précédemment, nos VPS sont divisés comme suit : 
 * Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER. Elle représente également les différents postes utilisateurs.
 
-* Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
+* Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessibles depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
 
 Les ports exposés par les VPS sont indiqués dans le schéma précédent.
 
