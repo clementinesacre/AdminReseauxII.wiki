@@ -1,7 +1,7 @@
 ## Division des VPS
-Nous avons décidé de séparer les différents services dans nos VPS correspondants. Tous les services qui ne doivent pas être accessible depuis l'extérieur sont regrouper dans un même VPS.
+Nous avons décidé de séparer les différents services dans nos VPS correspondants. Tous les services qui ne doivent pas être accessibles depuis l'extérieur sont regroupés dans un même VPS.
 
-Concernant les autres services, ils seront repartis sur les 2 autres VPS.
+Concernant les autres services, ils seront répartis sur les 2 autres VPS.
 
 ### Répartition
 <details>
@@ -65,8 +65,9 @@ Chaque sous-réseau contient une adresse IP et il aura accès à la zone interne
 
 Dans un premier temps, chaque VPS est sécurisé avec **Fail2Ban** et **UFW** (pour plus d'information [Fail2Ban et UFW](https://github.com/clementinesacre/AdminReseauxII/wiki/Sécurisation-du-prototype))
 
-Comme indiqué précédemment, nos VPS sont divisé comme suit. 
-* Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER.
+Comme indiqué précédemment, nos VPS sont divisé comme suit : 
+* Le VPS-IKRAM est la zone dite 'INTERNE' et contient les différents services tels que SOA-INT, ERP et RESOLVER. Elle représente également les différents postes utilisateurs.
+
 * Le VPS-JULIE est la zone dite 'DMZ' et contient les services accessible depuis l'extérieur tels que le SOA-EXT, WEB, VOIP et MAIL.
 
 Les ports exposés par les VPS sont indiqués dans le schéma précédent.
