@@ -3,22 +3,25 @@
 “Au niveau des employés, il est intéressant que vous proposiez un plan d’adressage IP, mais il ne vous est pas demandé de gérer la configuration IP des postes fixes et du réseau Wifi. Vous pourrez utiliser des IPs fixes pour implémenter l’adressage. Il faut cependant vous assurer que les postes puissent bénéficier d’un accès aux services internes et externes (résolution DNS, services web). Il vous est demandé de ne pas vous reposer sur les services de résolution de noms ni du fournisseur d’accès, ni d’autres fournisseurs extérieurs. Un contrôle du trafic Web généré par les employés est souhaitable. Il peut en outre être intéressant de réfléchir à la gestion des identités des employés pour l’utilisation des services internes.“
 
 ## Eléments techniques
-* Mise en place d'un SOA interne
-* Mise en place d'un résolveur
+* Mise en place d'un serveur SOA interne
+* Mise en place d'un serveur résolveur
 * Plan d’adressage IP
 * Mettre en place un contrôle de trafic web généré par les employés
 * Gestion des identités des employés au niveau des services internes
-* Intranet géré par le ERP web
+* Mise en place d'un serveur web ERP gérant l'intranet
 
 ## Solutions possibles
 ### SOA interne et Résolveur
+Le SOA interne est le responsable de toutes les informations concernant cette zone, le résolveur est le serveur qui se charge de répondre aux requêtes récursives des clients. Dans la zone interne, nous allons mettre en place 2 serveurs : un pour le SOA et un pour le résolveur. La création d’un résolveur DNS privé procure au moins trois avantages : la protection de la vie privée, l’assurance que les informations obtenues sont vraies, et la rapidité.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/)
+
 <details>
 <summary>Bind9</summary>
-Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre ([[1|https://fr.wikipedia.org/wiki/Mozilla_Public_License]])). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] ([[2|https://www.isc.org/bind/]]). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. ([[3|https://www.commentcamarche.net/contents/533-les-rfc]])) pour implémenter le protocole DNS ([[4|https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/]]). 
+Le serveur DNS Bind a la particularité d’être à peu près aussi vieux qu’Internet, c’est assez logiquement la référence du secteur.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/) Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre ([[1|https://fr.wikipedia.org/wiki/Mozilla_Public_License]])). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] ([[2|https://www.isc.org/bind/]]). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. ([[3|https://www.commentcamarche.net/contents/533-les-rfc]])) pour implémenter le protocole DNS ([[4|https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/]]). 
 </details>
 
 <details>
 <summary>Unbound</summary>
+Le deuxième résolveur DNS le plus utilisé est sans doute Unbound.[*](https://www.bortzmeyer.org/unbound.html)
 Unbound est un résolveur DNS de validation, récursif et de mise en cache.
 L'implémentation C de Unbound est développée et maintenue par NLnet Labs. Elle est basée sur des idées et des algorithmes tirés d'un prototype Java développé par Verisign Labs, Nominet, Kirei et ep.net.
 Unbound est conçu comme un ensemble de composants modulaires, de sorte que la validation DNSSEC (DNS sécurisé) et les stub-resolvers (qui ne fonctionnent pas comme un serveur, mais sont liés à une application) sont facilement réalisables. ([[5|https://alternativeto.net/software/unbound/about/]])
