@@ -8,7 +8,7 @@ Concernant les autres services, ils seront repartis sur les 2 autres VPS.
 <pre>
 VPS-clémentine : TEST
 VPS-julie : Zone DMZ.
-VPS-ikram : Zone INTERNE.
+VPS-ikram : Zone INTERNE + les clients 
 </pre>
 </details>
 
