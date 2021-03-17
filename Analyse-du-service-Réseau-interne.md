@@ -34,6 +34,10 @@ PowerDNS fournit un DNS faisant autorité, une résolution DNS, une préparation
  
 
 PowerDNS fournit des données DNS stockées dans des fichiers texte ou dans des bases de données tierces telles que MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase. ([[6|https://alternativeto.net/software/powerdns/about/]])
+
+PowerDNS Authoritative Server est un serveur de noms polyvalent qui prend en charge un grand nombre de backends (fichiers de zone simples ou dynamiques, se sont des banques de données contenant les enregistrements DNS)[*](https://doc.powerdns.com/authoritative/#).
+
+PowerDNS Recursor est un serveur de haute performance qui alimente la résolution DNS d'au moins 100 millions d'abonnés, il possède également des mesures anti-usurpations avancées[*](https://www.powerdns.com/recursor.html).
 </details>
 
 <details>
