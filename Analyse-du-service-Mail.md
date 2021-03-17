@@ -13,6 +13,7 @@
 * Possibilité d’utiliser les adresses mails en déplacement ou à domicile
 * Le client mail et le serveur mail doivent implémenter les protocoles POP, IMAP et SMTP
 
+* Préciser le MX du serveur mail dans le SOA externe
 
 ## Solutions possibles
  
@@ -96,9 +97,9 @@ Exim est un agent de transfert de courrier (MTA) utilisé sur les systèmes d'ex
 	</tr>
 	<tr>
 		<th>Public</th>
-		<td>?</td>
+		<td>n/a</td>
 		<td>Petit projet</td>
-		<td>?</td>
+		<td>n/a</td>
 		<td>Grosse entreprise</td>
 	</tr>
 	<tr>
