@@ -21,10 +21,12 @@ Le serveur DNS Bind a la particularité d’être à peu près aussi vieux qu’
 
 <details>
 <summary>Unbound</summary>
-Le deuxième résolveur DNS le plus utilisé est sans doute Unbound.[*](https://www.bortzmeyer.org/unbound.html)
-Unbound est un résolveur DNS de validation, récursif et de mise en cache.
+Le deuxième résolveur DNS le plus utilisé est sans doute Unbound.[*](https://www.bortzmeyer.org/unbound.html) Unbound est un résolveur DNS de validation, récursif et de mise en cache.
 L'implémentation C de Unbound est développée et maintenue par NLnet Labs. Elle est basée sur des idées et des algorithmes tirés d'un prototype Java développé par Verisign Labs, Nominet, Kirei et ep.net.
+
 Unbound est conçu comme un ensemble de composants modulaires, de sorte que la validation DNSSEC (DNS sécurisé) et les stub-resolvers (qui ne fonctionnent pas comme un serveur, mais sont liés à une application) sont facilement réalisables. ([[5|https://alternativeto.net/software/unbound/about/]])
+
+NLnet Labs a également développé NSD (Name Server Deamon) qui est un serveur autoritaire. Il a été développé pour des opérations dans des environnements où la vitesse, la fiabilité, la stabilité et la sécurité sont d'une grande importance.[*](https://nlnetlabs.nl/projects/nsd/about/)
 </details>
 
 <details>
@@ -32,12 +34,11 @@ Unbound est conçu comme un ensemble de composants modulaires, de sorte que la v
 PowerDNS est un serveur DNS qui fonctionne sur la plupart des dérivés d'Unix. PowerDNS propose un grand nombre de backends différents, allant de simples fichiers de zone de style BIND à des bases de données relationnelles et des algorithmes d'équilibrage de charge/de basculement. Un récurseur DNS est également inclus dans un programme séparé.
 PowerDNS fournit un DNS faisant autorité, une résolution DNS, une préparation à l'intégration en entreprise, une API pour fournir des zones et des enregistrements et un devTools de débogage.
  
-
 PowerDNS fournit des données DNS stockées dans des fichiers texte ou dans des bases de données tierces telles que MySQL, PostgreSQL, Microsoft SQL Server, Oracle ou Sybase. ([[6|https://alternativeto.net/software/powerdns/about/]])
 
-PowerDNS Authoritative Server est un serveur de noms polyvalent qui prend en charge un grand nombre de backends (fichiers de zone simples ou dynamiques, se sont des banques de données contenant les enregistrements DNS)[*](https://doc.powerdns.com/authoritative/#).
+PowerDNS Authoritative Server est un serveur de noms polyvalent qui prend en charge un grand nombre de backends (fichiers de zone simples ou dynamiques, se sont des banques de données contenant les enregistrements DNS).[*](https://doc.powerdns.com/authoritative/#)
 
-PowerDNS Recursor est un serveur de haute performance qui alimente la résolution DNS d'au moins 100 millions d'abonnés, il possède également des mesures anti-usurpations avancées[*](https://www.powerdns.com/recursor.html).
+PowerDNS Recursor est un serveur de haute performance qui alimente la résolution DNS d'au moins 100 millions d'abonnés, il possède également des mesures anti-usurpations avancées.[*](https://www.powerdns.com/recursor.html)
 </details>
 
 <details>
