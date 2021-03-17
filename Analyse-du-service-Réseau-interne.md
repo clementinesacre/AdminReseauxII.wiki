@@ -96,11 +96,12 @@ Sources utilisées : ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki
 
 ### Intranet - ERP web
 Un ERP est un progiciel qui permet « de gérer l'ensemble des processus d'une entreprise en intégrant l'ensemble de ses fonctions, dont la gestion des ressources humaines, la gestion comptable et financière, l'aide à la décision, mais aussi la vente, la distribution, l'approvisionnement et le commerce électronique »[*](http://gdt.oqlf.gouv.qc.ca/ficheOqlf.aspx?Id_Fiche=8874062)
+
 Parmi les nombreux outils ERP, on retrouve Odoo, NetSuite et Axelor.
 
 <details>
 <summary>Odoo</summary>
-Odoo est initialement un progiciel open-source de gestion intégré comprenant de très nombreux modules permettant de répondre à de nombreux besoins de gestion des entreprises (ERP), il est utilisé par plus de cinq millions d’utilisateurs pour gérer leurs entreprises à travers le monde et est le système ERP open-source le plus populaire
+Odoo est initialement un progiciel open-source de gestion intégré comprenant de très nombreux modules permettant de répondre à de nombreux besoins de gestion des entreprises (ERP), il est utilisé par plus de cinq millions d’utilisateurs pour gérer leurs entreprises à travers le monde et est le système ERP open-source le plus populaire[*](https://fr.wikipedia.org/wiki/Odoo).
 </details>
 
 <details>
@@ -110,7 +111,7 @@ Odoo est initialement un progiciel open-source de gestion intégré comprenant d
 
 <details>
 <summary>Axelor</summary>
-
+Axelor est un ERP Open Source puissant, évolutif et facilement personnalisable, composé de plus d’une vingtaine d’applications métiers intégrées.
 </details>
 
 
