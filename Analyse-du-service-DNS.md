@@ -9,6 +9,7 @@
 ### Eléments techniques
 
 * Mise en place d'un SOA externe
+* Le logiciel utilisé pour mettre en place le SOA doit être une solution locale, afin de ne pas déprendre d'hébergeur
 
 ## Solutions possibles
 
