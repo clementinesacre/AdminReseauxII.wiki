@@ -6,14 +6,12 @@
 
 ## Eléments techniques
 
-* Implémenter un serveur mail
-* Mettre en place des adresses mails pour chacun des employés au format nom.prenom@woodytoys.be, ainsi que des adresses mails génériques ( contact@woodytoys.be et b2b@woodytoys.be)
-* Possibilité de consulter le courrier électronique
-* Possibilité d’envoyer des mails via un client mail classique
-* Possibilité d’utiliser les adresses mails en déplacement ou à domicile
-* Le client mail et le serveur mail doivent implémenter les protocoles POP, IMAP et SMTP
-
+* Implémenter un serveur POP et IMAP
+* Implémenter un serveur SMTP
 * Préciser le MX du serveur mail dans le SOA externe
+* Configurer le SOA externe pour laisser le trafic adéquat permettant aux employés de consulter leur mail depuis l'extérieur
+* Configurer le firewall pour qu'il redirige l'accès aux mails vers le serveur mail
+* Mettre en place des adresses mails pour chacun des employés au format nom.prenom@woodytoys.be, ainsi que des adresses mails génériques ( contact@woodytoys.be et b2b@woodytoys.be)
 
 ## Solutions possibles
  
@@ -127,19 +125,19 @@ Ce service est **Dovecot**. Dovecot est un serveur IMAP et POP3 open-source pour
 
 - [ ] Installer Postfix et l’implémenter (en tant que serveur SMTP) (spécifier la manière dont Postfix écoute le réseau, gestion du domaine, gérer les spams, …) 
 - [ ] Installer Dovecot et l’implémenter (en tant que serveur POP et IMAP)
-- [ ] Chaque employé doit possèder une adresse mail
+- [ ] Créer une adresse mail pour chaque employé 
 - [ ] Créer l'adresse 'contact@wtl2-1.ephec.be'
 - [ ] Rediriger les mails depuis contact@woodytoys.be vers b2b@woodytoys.be
 - [ ] Implémenter un annuaire afin de lier les boites mail à une gestion centralisée des identités
-- [ ] Les boites mail doivent être consultables
+- [ ] Configurer le serverur afin que les boites mail puissent être consultables
     - [ ] depuis le serveur via le fichier mailbox
     - [ ] depuis l'entreprise via POP/IMAP
     - [ ] depuis n'importe où via POP/IMAP
-- [ ] Possibilité d'envoyer un mail 
+- [ ] Configurer le serveur mail afin qu'il soit possible d'envoyer un mail 
     - [ ] depuis une adresse de l'entreprise vers l'extérieur
     - [ ] depuis n'importe quelle adresse vers une adresse de l'entreprise
     - [ ] entre personnes de l'entreprise
-- [ ] Le service mail fonctionne également en IPv6
+- [ ] Implémenter le service mail pour qu'il fonctionne également en IPv6
 - [ ] Préciser le MX dans le SOA externe
 - [ ] Dans le firewall, préciser un port forward afin de rediriger l'accès aux mails vers le servermail
 - [ ] _Bonus : Implémenter et configurer un webmail_
