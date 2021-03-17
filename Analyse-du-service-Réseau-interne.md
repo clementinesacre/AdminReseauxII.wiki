@@ -12,15 +12,18 @@
 
 ## Solutions possibles
 ### SOA interne et Résolveur
-Le SOA interne est le responsable de toutes les informations concernant cette zone, le résolveur est le serveur qui se charge de répondre aux requêtes récursives des clients. Dans la zone interne, nous allons mettre en place 2 serveurs : un pour le SOA et un pour le résolveur. La création d’un résolveur DNS privé procure au moins trois avantages : la protection de la vie privée, l’assurance que les informations obtenues sont vraies, et la rapidité.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/)
+Le SOA interne est le responsable de toutes les informations concernant cette zone, le résolveur est le serveur qui se charge de répondre aux requêtes récursives des clients. 
+ 
+Dans la zone interne, nous allons mettre en place 2 serveurs : un pour le SOA et un pour le résolveur. La création d’un résolveur DNS privé procure au moins trois avantages : la protection de la vie privée, l’assurance que les informations obtenues sont vraies, et la rapidité.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/)
 
 <details>
 <summary>Bind9</summary>
-Le serveur DNS Bind a la particularité d’être à peu près aussi vieux qu’Internet, c’est assez logiquement la référence du secteur.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/) 
-
+Le serveur DNS Bind a la particularité d’être à peu près aussi vieux qu’Internet, c’est assez logiquement la référence du secteur.[*](https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/)
+ 
 Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public License ; licence libre ([[1|https://fr.wikipedia.org/wiki/Mozilla_Public_License]])). Les utilisateurs sont libres de lui ajouter des fonctionnalités et de contribuer à la communauté via [[Gitlab|https://gitlab.isc.org/isc-projects/bind9/-/blob/main/CONTRIBUTING.md]] ([[2|https://www.isc.org/bind/]]). Bind9 est le serveur de référence qui s’appuie directement sur les RFC (= ensemble de documents qui font référence auprès de la Communauté Internet et qui décrivent et aident à l'implémentation, débattent de la majorité des normes, standards, technologies et protocoles liés à Internet et aux réseaux en général. ([[3|https://www.commentcamarche.net/contents/533-les-rfc]])) pour implémenter le protocole DNS ([[4|https://www.deltasight.fr/resolveur-dns-prive-grace-a-bind9/]]). 
-
+ 
 Les serveurs BIND9 peuvent être récursifs, c’est-à-dire interroger tour à tour les serveurs DNS nécessaires jusqu'à obtenir la réponse, et la transmettre à leur client.[*](https://doc.ubuntu-fr.org/bind9)
+ 
 En tant que serveur maitre primaire (= serveur autoritaire), BIND9 lit les données d'une zone dans un fichier sur son serveur hôte et il fait autorité pour cette zone.[*](https://guide.ubuntu-fr.org/server/dns-configuration.html)
 </details>
 
