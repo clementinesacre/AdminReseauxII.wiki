@@ -95,25 +95,7 @@ Dnsmasq (pour DNS masquerade ([[7|https://en.wikipedia.org/wiki/Dnsmasq]])) est 
 Sources utilisées : ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[7|https://en.wikipedia.org/wiki/Dnsmasq]])([[8|https://alternativeto.net/software/dnsmasq/about/]])([[9|https://dnswatch.com/dns-docs/UNBOUND/]])([[10|https://doc.powerdns.com/authoritative/security.html]])([[11|https://doc.powerdns.com/]])([[12|https://ns1.com/resources/bind-dns-pros-cons-and-alternatives]])([[13|https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software]])([[14|https://alanporter.com/blog/2014-03-09/dnsmasq-unbound]])([[15|https://thekelleys.org.uk/dnsmasq/doc.html]])
 
 ### Intranet - ERP web
-Un ERP est un progiciel qui permet « de gérer l'ensemble des processus d'une entreprise en intégrant l'ensemble de ses fonctions, dont la gestion des ressources humaines, la gestion comptable et financière, l'aide à la décision, mais aussi la vente, la distribution, l'approvisionnement et le commerce électronique »[*](http://gdt.oqlf.gouv.qc.ca/ficheOqlf.aspx?Id_Fiche=8874062)
-
-Parmi les nombreux outils ERP, on retrouve Odoo, NetSuite et Axelor.
-
-<details>
-<summary>Odoo</summary>
-Odoo est initialement un progiciel open-source de gestion intégré comprenant de très nombreux modules permettant de répondre à de nombreux besoins de gestion des entreprises (ERP), il est utilisé par plus de cinq millions d’utilisateurs pour gérer leurs entreprises à travers le monde et est le système ERP open-source le plus populaire[*](https://fr.wikipedia.org/wiki/Odoo).
-</details>
-
-<details>
-<summary>NetSuite</summary>
-
-</details>
-
-<details>
-<summary>Axelor</summary>
-Axelor est un ERP Open Source puissant, évolutif et facilement personnalisable, composé de plus d’une vingtaine d’applications métiers intégrées.
-</details>
-
+Pour l'intranet, on retrouve plusieurs solutions, celles-ci sont disponibles [ici](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web).
 
 ## Solution choisie + détails
 ### SOA et résolveur
