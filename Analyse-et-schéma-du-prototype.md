@@ -74,12 +74,12 @@ Les ports exposés par les VPS sont indiqués dans le schéma précédent.
 
 ### Configuration transposable
 
-Pour garantir la portabilité de ce projet, il doit être le plus semblable possible à un réseau réel.
+Afin de rendre la portabilité possible pour ce projet, il doit être configuré de la manière la plus proche possible de celle d'un réseau dans la vie réelle.
 
-Malgré notre "but" principal, nous sommes conscientes qu'il s'agit d'un projet qui sera testé qu'en local ce qui provoquera quelques problèmes lors de l'implémentation sur du vrai matériel. Il ne faut pas oublier que nous faisons de la simulation et nous travaillons pas sur du vrai matériel ce qui est déjà une différence à prendre en compte.
+Nous sommes conscientes qu'il s'agit d'un projet qui sera testé qu'en local ce qui provoquera quelques problèmes lors de l'implémentation sur du vrai matériel. Il est important d'indiquer que nous ne travaillons pas sur du vrai matériel ce qui est déjà une différence à prendre en compte.
 
 Dans notre réseau, chaque service se trouvera sur un VPS différent, contrairement au réseau réel où cela ne doit pas être forcément le cas, il se peut que des services soient regroupés sur le même hôte et que sur nos VPS ils soient séparés.
-De plus, il faut faire très attention à ce que les différents serveurs à implémenter soient le plus indépendant possible afin de pouvoir les mettre facilement en place sur le réseau de l'entreprise et ce, sans devoir modifier (et si oui, alors très peu) les fichiers de configuration proposés.
+De plus, il faut faire très attention à ce que les différents services à implémenter soient autonomes afin de pouvoir les mettre facilement en place sur le réseau de l'entreprise et ce, sans devoir modifier (et si oui, alors très peu) les fichiers de configuration proposés.
 
 En résumé, il serait possible de transposer les configurations vers l'entreprise.
 Pour cela, nous proposons les différents fichiers de configuration sur notre repository GitHub et chaque fichier de configuration se trouve à l'intérieur de son dossier correspondant.
