@@ -9,7 +9,8 @@
 ### Eléments techniques
 
 * Mise en place d'un SOA externe
-* Le logiciel utilisé pour mettre en place le SOA doit être une solution locale, afin de ne pas déprendre d'hébergeur
+* Préciser le RR A du résolveur, du ERP-WEB et de la base de données
+* Préciser les RR PTR du résolveur, du ERP-WEB et de la base de données
 
 ## Solutions possibles
 
