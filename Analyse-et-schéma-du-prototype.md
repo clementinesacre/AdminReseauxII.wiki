@@ -76,15 +76,15 @@ Les ports exposés par les VPS sont indiqués dans le schéma précédent.
 
 Pour garantir la portabilité de ce projet, il doit être le plus semblable possible à un réseau réel.
 
-Malgré notre "but" principal, nous sommes conscientes qu'il s'agit d'un environnement non réel ce qui provoquera certains problèmes lors de l'implémentation sur du vrai matériel. Il ne faut pas oublier que nous faisons de la simulation et nous travaillons pas sur du vrai matériel ce qui est déjà une différence à prendre en compte.
+Malgré notre "but" principal, nous sommes conscientes qu'il s'agit d'un projet qui sera testé qu'en local ce qui provoquera quelques problèmes lors de l'implémentation sur du vrai matériel. Il ne faut pas oublier que nous faisons de la simulation et nous travaillons pas sur du vrai matériel ce qui est déjà une différence à prendre en compte.
 
 Dans notre réseau, chaque service se trouvera sur un VPS différent, contrairement au réseau réel où cela ne doit pas être forcément le cas, il se peut que des services soient regroupés sur le même hôte et que sur nos VPS ils soient séparés.
 De plus, il faut faire très attention à ce que les différents serveurs à implémenter soient le plus indépendant possible afin de pouvoir les mettre facilement en place sur le réseau de l'entreprise et ce, sans devoir modifier (et si oui, alors très peu) les fichiers de configuration proposés.
 
 En résumé, il serait possible de transposer les configurations vers l'entreprise.
-C'est pour cela que nous proposons les différents fichiers de configuration sur notre repository GitHub et chaque fichier de configuration se trouve à l'intérieur de son dossier correspondant.
+Pour cela, nous proposons les différents fichiers de configuration sur notre repository GitHub et chaque fichier de configuration se trouve à l'intérieur de son dossier correspondant.
 
-Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables facilement puisque les fichiers de configuration seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait pas y avoir de problème pour les transposer dans l'entreprise.
+Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables (en étant conscient de certains changements à devoir faire) puisque les fichiers de configuration seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait pas y avoir de problème pour les transposer dans l'entreprise.
 
 > Il est important de comprendre les configurations réalisées pour les différents services et de respecter la documentation fournie.
 
