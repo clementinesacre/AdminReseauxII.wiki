@@ -24,7 +24,7 @@ Bind9 est un logiciel libre transparent, sous licence MPL 2.0 (= Mozilla Public 
  
 Les serveurs BIND9 peuvent être récursifs, c’est-à-dire interroger tour à tour les serveurs DNS nécessaires jusqu'à obtenir la réponse, et la transmettre à leur client.[*](https://doc.ubuntu-fr.org/bind9)
  
-En tant que serveur maitre primaire (= serveur autoritaire), BIND9 lit les données d'une zone dans un fichier sur son serveur hôte et il fait autorité pour cette zone.[*](https://guide.ubuntu-fr.org/server/dns-configuration.html)
+En tant que serveur autoritaire, BIND9 lit les données d'une zone dans un fichier sur son serveur hôte et il fait autorité pour cette zone.[*](https://guide.ubuntu-fr.org/server/dns-configuration.html)
 </details>
 
 <details>
@@ -110,7 +110,7 @@ Dnsmasq (pour DNS masquerade ([[7|https://en.wikipedia.org/wiki/Dnsmasq]])) est 
 Sources utilisées : ([[6|https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-DNS]])([[7|https://en.wikipedia.org/wiki/Dnsmasq]])([[8|https://alternativeto.net/software/dnsmasq/about/]])([[9|https://dnswatch.com/dns-docs/UNBOUND/]])([[10|https://doc.powerdns.com/authoritative/security.html]])([[11|https://doc.powerdns.com/]])([[12|https://ns1.com/resources/bind-dns-pros-cons-and-alternatives]])([[13|https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software]])([[14|https://alanporter.com/blog/2014-03-09/dnsmasq-unbound]])([[15|https://thekelleys.org.uk/dnsmasq/doc.html]])
 
 ### Intranet - ERP web
-Pour l'intranet, on retrouve plusieurs solutions, celles-ci sont disponibles [ici](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web).
+Pour l'intranet, on retrouve plusieurs solutions, celles-ci sont disponibles [ici](https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-Web). Dans la zone interne, on retrouve une base de donnée et un serveur web procurant un site dynamique. Ce site doit avoir accès aux données de la DB tout en contrôlant cet accès.
 
 ## Solution choisie + détails
 ### SOA et résolveur
