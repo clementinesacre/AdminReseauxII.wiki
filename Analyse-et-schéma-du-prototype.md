@@ -84,7 +84,7 @@ De plus, il faut faire très attention à ce que les différents serveurs à imp
 En résumé, il serait possible de transposer les configurations vers l'entreprise.
 Pour cela, nous proposons les différents fichiers de configuration sur notre repository GitHub et chaque fichier de configuration se trouve à l'intérieur de son dossier correspondant.
 
-Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables (en étant conscient de certains changements à devoir faire) puisque les fichiers de configuration seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait pas y avoir de problème pour les transposer dans l'entreprise.
+Chaque dossier est propre à chaque service, ce qui provoque que l'entièreté de nos services peuvent être transposables (en étant conscient des petits changements à devoir faire) puisque les fichiers de configuration seront déjà réalisés et testés en local, ce qui indique qu'il ne devrait pas y avoir de problème pour les transposer dans l'entreprise.
 
 > Il est important de comprendre les configurations réalisées pour les différents services et de respecter la documentation fournie.
 
