@@ -34,6 +34,8 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 
 * Mise en place d'un firewall (Attaques par force-brute sont récurrentes) afin de sécuriser le serveur.
 
+* Réalisation d'un système de passerelles SIP vers téléphonique classique.
+
 
 ## Solutions possibles
 
