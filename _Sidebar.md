@@ -1,3 +1,5 @@
+* <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sch%C3%A9ma-r%C3%A9seau">Schéma réseau</a>
+
 # Service DNS
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Analyse-du-service-DNS">Analyse service DNS</a>
 * <a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Configuration-du-service-DNS">Configuration service DNS</a>
