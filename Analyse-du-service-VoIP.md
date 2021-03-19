@@ -32,7 +32,7 @@ Au niveau du service téléphonique,  il faut concevoir un nouveau plan d'adress
 
    > Configuration du SOA-externe afin de permettre les connexions du réseau public vers les lignes internes (Ajout des RR SRV dans le fichier de zone)
 
-* Mise en place d'un firewall (Attaques par force-brute sont récurrentes)
+* Mise en place d'un firewall (Attaques par force-brute sont récurrentes) afin de sécuriser le serveur.
 
 
 ## Solutions possibles
